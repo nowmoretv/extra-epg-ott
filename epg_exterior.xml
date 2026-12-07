@@ -6,65 +6,11 @@
   <channel id="QVC US">
     <display-name>QVC US</display-name>
   </channel>
-  <channel id="QVC 2 US">
-    <display-name>QVC 2 US</display-name>
-  </channel>
-  <channel id="QVC 3 US">
-    <display-name>QVC 3 US</display-name>
+  <channel id="Tastemade US">
+    <display-name>Tastemade US</display-name>
   </channel>
   <channel id="TNT US">
     <display-name>TNT US</display-name>
-  </channel>
-  <channel id="ABC LA US">
-    <display-name>ABC LA US</display-name>
-  </channel>
-  <channel id="ABC6 US">
-    <display-name>ABC6 US</display-name>
-  </channel>
-  <channel id="CBS LA US">
-    <display-name>CBS LA US</display-name>
-  </channel>
-  <channel id="CW LV US">
-    <display-name>CW LV US</display-name>
-  </channel>
-  <channel id="FOX NY US">
-    <display-name>FOX NY US</display-name>
-  </channel>
-  <channel id="NBC LA US">
-    <display-name>NBC LA US</display-name>
-  </channel>
-  <channel id="NBC NY US">
-    <display-name>NBC NY US</display-name>
-  </channel>
-  <channel id="Telemundo 52 LA US">
-    <display-name>Telemundo 52 LA US</display-name>
-  </channel>
-  <channel id="Telemundo Puerto Rico">
-    <display-name>Telemundo Puerto Rico</display-name>
-  </channel>
-  <channel id="Telemundo 51 Miami US">
-    <display-name>Telemundo 51 Miami US</display-name>
-  </channel>
-  <channel id="CNN International">
-    <display-name>CNN International</display-name>
-  </channel>
-  <channel id="Game Show Network East US">
-    <display-name>Game Show Network East US</display-name>
-  </channel>
-  <channel id="TVE Internacional America 2">
-    <display-name>TVE Internacional America 2</display-name>
-  </channel>
-  <channel id="Telemundo East US">
-    <display-name>Telemundo East US</display-name>
-  </channel>
-  <channel id="Universo East US">
-    <display-name>Universo East US</display-name>
-  </channel>
-  <channel id="USA Network East US">
-    <display-name>USA Network East US</display-name>
-  </channel>
-  <channel id="Tastemade US">
-    <display-name>Tastemade US</display-name>
   </channel>
   <channel id="CBC News Network CA">
     <display-name>CBC News Network CA</display-name>
@@ -87,712 +33,352 @@
   <channel id="Telemundo West US EPGpw">
     <display-name>Telemundo West US EPGpw</display-name>
   </channel>
-  <programme start="20261206191000 +0000" stop="20261206195500 +0000" channel="TVE Internacional America">
-    <title>Saber y ganar - Fin de semana</title>
-  </programme>
-  <programme start="20261206195500 +0000" stop="20261206205000 +0000" channel="TVE Internacional America">
-    <title>Telediario 2a. edición</title>
-  </programme>
-  <programme start="20261206205000 +0000" stop="20261206210000 +0000" channel="TVE Internacional America">
-    <title>Deportes</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206211200 +0000" channel="TVE Internacional America">
-    <title>Guapo heredero busca esposa</title>
-  </programme>
-  <programme start="20261206211200 +0000" stop="20261206225000 +0000" channel="TVE Internacional America">
-    <title>Guapo heredero busca esposa</title>
-  </programme>
-  <programme start="20261206225000 +0000" stop="20261206232000 +0000" channel="TVE Internacional America">
-    <title>Viaje al centro de la tele</title>
-  </programme>
-  <programme start="20261206232000 +0000" stop="20261207010000 +0000" channel="TVE Internacional America">
-    <title>Cosas nuestras</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="TVE Internacional America">
-    <title>TD Internacional</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207013500 +0000" channel="TVE Internacional America">
-    <title>La suerte en tus manos</title>
-  </programme>
   <programme start="20261207013500 +0000" stop="20261207023500 +0000" channel="TVE Internacional America">
     <title>Imprescindibles : Tamara Rojo: Todos los sueños en mí</title>
   </programme>
-  <programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="CBC News Network CA">
-    <title>CBC Newsroom With Natasha Fatah</title>
+  <programme start="20261207023500 +0000" stop="20261207035000 +0000" channel="TVE Internacional America">
+    <title>Cachitos de hierro y cromo</title>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="CBC News Network CA">
-    <title>CBC Newsroom With Natasha Fatah</title>
+  <programme start="20261207035000 +0000" stop="20261207045500 +0000" channel="TVE Internacional America">
+    <title>Cachitos de hierro y cromo</title>
   </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="CBC News Network CA">
-    <title>About That</title>
+  <programme start="20261207045500 +0000" stop="20261207052500 +0000" channel="TVE Internacional America">
+    <title>Plano general</title>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="CBC News Network CA">
-    <title>Cross Country Check Up</title>
+  <programme start="20261207052500 +0000" stop="20261207061500 +0000" channel="TVE Internacional America">
+    <title>En portada</title>
   </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="CBC News Network CA">
-    <title>Rosemary Barton Live</title>
+  <programme start="20261207061500 +0000" stop="20261207065000 +0000" channel="TVE Internacional America">
+    <title>Metrópolis</title>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="CBC News Network CA">
-    <title>The Fifth Estate</title>
+  <programme start="20261207065000 +0000" stop="20261207093500 +0000" channel="TVE Internacional America">
+    <title>La hora de la 1</title>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="CBC News Network CA">
-    <title>CBC Newsroom with Deana Sumanac-Johnson</title>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206230000 +0000" channel="CityNews Toronto">
-    <title>CityNews 24/7</title>
+  <programme start="20261207030000 +0000" stop="20261207040000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
-  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="CityNews Toronto">
-    <title>CityNews Weekend</title>
+  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="CBC News Network CA">
+    <title>The Nature of Things</title>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207090000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
   <programme start="20261207000000 +0000" stop="20261207040000 +0000" channel="CityNews Toronto">
     <title>CityNews 24/7</title>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="Global News CA">
-    <title>Global News at Noon</title>
+  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="CityNews Toronto">
+    <title>CityNews Weekend</title>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="Global News CA">
-    <title>Global News at Noon</title>
+  <programme start="20261207050000 +0000" stop="20261207110000 +0000" channel="CityNews Toronto">
+    <title>CityNews 24/7 Overnight</title>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="Global News CA">
-    <title>BC 1 News</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="Global News CA">
-    <title>BC 1 News</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="Global News CA">
-    <title>Global National</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="Global News CA">
-    <title>BC 1 News</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="Global News CA">
-    <title>Global National</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="Global News CA">
-    <title>BC 1 News</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207005900 +0000" channel="Global News CA">
-    <title>Global National</title>
-  </programme>
-  <programme start="20261207005900 +0000" stop="20261207020000 +0000" channel="Global News CA">
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="Global News CA">
     <title>Global News Hour</title>
   </programme>
-  <programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="Ici RDI">
-    <title>L'info maintenant</title>
+  <programme start="20261207030000 +0000" stop="20261207033000 +0000" channel="Global News CA">
+    <title>BC1 News Evening</title>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="Ici RDI">
-    <title>L'info maintenant</title>
+  <programme start="20261207033000 +0000" stop="20261207040000 +0000" channel="Global News CA">
+    <title>Global National</title>
   </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="Ici RDI">
-    <title>L'info maintenant</title>
+  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="Global News CA">
+    <title>Global News Hour</title>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="Ici RDI">
-    <title>L'info maintenant</title>
+  <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="Global News CA">
+    <title>BC1 News Evening</title>
   </programme>
-  <programme start="20261206213000 +0000" stop="20261206220000 +0000" channel="Ici RDI">
-    <title>L'épicerie</title>
+  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="Global News CA">
+    <title>Global National</title>
   </programme>
-  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="Ici RDI">
+  <programme start="20261207060000 +0000" stop="20261207063500 +0000" channel="Global News CA">
+    <title>Global News at 11</title>
+  </programme>
+  <programme start="20261207063500 +0000" stop="20261207070000 +0000" channel="Global News CA">
+    <title>Global National</title>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207073000 +0000" channel="Global News CA">
+    <title>Global News at 11</title>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="Global News CA">
+    <title>Global News at 11</title>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="Global News CA">
+    <title>Global News at 11</title>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207023000 +0000" channel="Ici RDI">
     <title>Le téléjournal avec Claudine Bourbonnais</title>
   </programme>
-  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="Ici RDI">
-    <title>La facture</title>
+  <programme start="20261207023000 +0000" stop="20261207033000 +0000" channel="Ici RDI">
+    <title>La semaine verte</title>
   </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="Ici RDI">
+  <programme start="20261207033000 +0000" stop="20261207040000 +0000" channel="Ici RDI">
+    <title>Le national</title>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207043000 +0000" channel="Ici RDI">
+    <title>Le national</title>
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="Ici RDI">
+    <title>Le journal de France 2</title>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="Ici RDI">
     <title>Le téléjournal avec Claudine Bourbonnais</title>
   </programme>
-  <programme start="20261206233000 +0000" stop="20261207003000 +0000" channel="Ici RDI">
-    <title>Enquête</title>
+  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="Ici RDI">
-    <title>L'info maintenant</title>
+  <programme start="20261207060000 +0000" stop="20261207063000 +0000" channel="Ici RDI">
+    <title>Le téléjournal avec Claudine Bourbonnais</title>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="Ici RDI">
-    <title>Les grands reportages</title>
+  <programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261206180000 +0000" stop="20261206203000 +0000" channel="AMC US">
-    <title>Edward Scissorhands</title>
+  <programme start="20261207070000 +0000" stop="20261207073000 +0000" channel="Ici RDI">
+    <title>Le téléjournal avec Claudine Bourbonnais</title>
   </programme>
-  <programme start="20261206203000 +0000" stop="20261206230000 +0000" channel="AMC US">
-    <title>The Wizard of Oz</title>
+  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="AMC US">
-    <title>Elf</title>
+  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="Ici RDI">
+    <title>Le téléjournal avec Claudine Bourbonnais</title>
+  </programme>
+  <programme start="20261207003000 +0000" stop="20261207023000 +0000" channel="AMC US">
+    <title>Scrooged</title>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207031500 +0000" channel="AMC US">
-    <title>National Lampoon's Christmas Vacation</title>
+    <title lang="en">National Lampoon's Christmas Vacation</title>
   </programme>
-  <programme start="20261206170000 +0000" stop="20261206210000 +0000" channel="QVC US">
-    <title>In the Kitchen With David</title>
+  <programme start="20261207023000 +0000" stop="20261207030000 +0000" channel="AMC US">
+    <title>‘Twas the Night Before Christmas</title>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261207010000 +0000" channel="QVC US">
-    <title>Giftathon Weekend</title>
+  <programme start="20261207030000 +0000" stop="20261207041500 +0000" channel="AMC US">
+    <title>The Year Without a Santa Claus</title>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="QVC US">
-    <title>Denim And Co.</title>
+  <programme start="20261207031500 +0000" stop="20261207053000 +0000" channel="AMC US">
+    <title lang="en">National Lampoon's Christmas Vacation</title>
+  </programme>
+  <programme start="20261207041500 +0000" stop="20261207060000 +0000" channel="AMC US">
+    <title>Eight Crazy Nights</title>
+  </programme>
+  <programme start="20261207053000 +0000" stop="20261207073000 +0000" channel="AMC US">
+    <title lang="en">Scrooged</title>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207063000 +0000" channel="AMC US">
+    <title>Paid Programming</title>
+  </programme>
+  <programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="AMC US">
+    <title>Paid Programming</title>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207073000 +0000" channel="AMC US">
+    <title>Paid Programming</title>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="AMC US">
+    <title>Paid Programming</title>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="AMC US">
+    <title lang="en">'Twas the Night Before Christmas</title>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="AMC US">
+    <title>Paid Programming</title>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207091500 +0000" channel="AMC US">
+    <title lang="en">The Year Without a Santa Claus</title>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="QVC US">
     <title lang="en">Denim &amp; Co.</title>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="QVC 2 US">
-    <title>Belle by Kim Gravel -- Fashion</title>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="QVC US">
+    <title>Just Reduced – Fashion And Accessories</title>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="QVC 2 US">
-    <title>Susan Graver Style</title>
+  <programme start="20261207030000 +0000" stop="20261207040000 +0000" channel="QVC US">
+    <title>Belle by Kim Gravel — Fashion</title>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="QVC 2 US">
-    <title>MUK LUKS - Wear Your Way of Life</title>
+  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="QVC US">
+    <title lang="en">Giftathon Weekend</title>
   </programme>
-  <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="QVC 2 US">
-    <title>Accessories Gift List</title>
+  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="QVC US">
+    <title>Philosophy — Beauty</title>
   </programme>
-  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="QVC 2 US">
-    <title>Beautiful by Lawrence Zarian</title>
+  <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="QVC US">
+    <title>Laura Geller Makeup Studio</title>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="QVC 2 US">
-    <title>Obsessed With Handbags</title>
+  <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="QVC US">
+    <title lang="en">Belle by Kim Gravel -- Fashion</title>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="QVC 2 US">
-    <title>Giftathon Weekend</title>
+  <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="QVC US">
+    <title>Belle by Kim Gravel — Fashion</title>
   </programme>
-  <programme start="20261206170000 +0000" stop="20261206210000 +0000" channel="QVC 3 US">
-    <title>Saturday Morning Gifts</title>
+  <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="QVC US">
+    <title lang="en">Shoe Shopping</title>
   </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="QVC 3 US">
-    <title>No Makeup Makeup</title>
+  <programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="QVC US">
+    <title>Fashion Deals With Leah Williams</title>
   </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="QVC 3 US">
-    <title>Belle by Kim Gravel -- Fashion</title>
+  <programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="QVC US">
+    <title lang="en">Just Reduced - Fashion &amp; Accessories</title>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="QVC 3 US">
-    <title>Friday Night Beauty</title>
+  <programme start="20261207080000 +0000" stop="20261207090000 +0000" channel="QVC US">
+    <title lang="en">Belle by Kim Gravel -- Fashion</title>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="QVC 3 US">
-    <title>Over 50 And Fabulous</title>
+  <programme start="20261207020000 +0000" stop="20261207023000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
   </programme>
-  <programme start="20261206180000 +0000" stop="20261206203000 +0000" channel="TNT US">
-    <title>Wonka</title>
+  <programme start="20261207020000 +0000" stop="20261207023000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
   </programme>
-  <programme start="20261206203000 +0000" stop="20261206223000 +0000" channel="TNT US">
-    <title>A Christmas Story</title>
+  <programme start="20261207023000 +0000" stop="20261207030000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
   </programme>
-  <programme start="20261206223000 +0000" stop="20261207010000 +0000" channel="TNT US">
-    <title>Jumanji: Welcome to the Jungle</title>
+  <programme start="20261207023000 +0000" stop="20261207030000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207033000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207033000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207033000 +0000" stop="20261207040000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207033000 +0000" stop="20261207040000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207043000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207043000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="Tastemade US">
+    <title>Andrew Zimmern’s Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s Feasts for Less</title>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207063000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s Feasts for Less</title>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207073000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207090000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s Feasts for Less</title>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="Tastemade US">
+    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
   </programme>
   <programme start="20261207010000 +0000" stop="20261207034100 +0000" channel="TNT US">
-    <title>Jumanji: The Next Level</title>
+    <title lang="en">Jumanji: The Next Level</title>
   </programme>
-  <programme start="20261206190000 +0000" stop="20261206200200 +0000" channel="ABC LA US">
-    <title>America's Funniest Home Videos - Festive Flops, Santa's Knee, and Holiday Hijinks</title>
+  <programme start="20261207012200 +0000" stop="20261207035000 +0000" channel="TNT US">
+    <title>Shazam!</title>
   </programme>
-  <programme start="20261206200200 +0000" stop="20261206230000 +0000" channel="ABC LA US">
-    <title>Die Hard</title>
+  <programme start="20261207034100 +0000" stop="20261207062200 +0000" channel="TNT US">
+    <title lang="en">Red One</title>
   </programme>
-  <programme start="20261206230000 +0000" stop="20261206233500 +0000" channel="ABC LA US">
-    <title>Eyewitness News 11PM</title>
+  <programme start="20261207035000 +0000" stop="20261207040000 +0000" channel="TNT US">
+    <title>Foul Play With Anthony Davis: Shorts</title>
   </programme>
-  <programme start="20261206233500 +0000" stop="20261207000000 +0000" channel="ABC LA US">
-    <title>ABC7's Sunday Night Sports</title>
+  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="TNT US">
+    <title>Charmed</title>
   </programme>
-  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="ABC LA US">
-    <title>9-1-1 - Disconnected</title>
+  <programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="TNT US">
+    <title>Charmed</title>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="ABC LA US">
-    <title>The Rookie - Three Billboards</title>
+  <programme start="20261207060000 +0000" stop="20261207065900 +0000" channel="TNT US">
+    <title>Charmed</title>
   </programme>
-  <programme start="20261206170200 +0000" stop="20261206200000 +0000" channel="ABC6 US">
-    <title>Die Hard</title>
+  <programme start="20261207062200 +0000" stop="20261207085000 +0000" channel="TNT US">
+    <title lang="en">Shazam!</title>
   </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="ABC6 US">
-    <title>Action News 11 PM</title>
+  <programme start="20261207065900 +0000" stop="20261207075800 +0000" channel="TNT US">
+    <title>Charmed</title>
   </programme>
-  <programme start="20261206203000 +0000" stop="20261206204500 +0000" channel="ABC6 US">
-    <title>Action News 11:30 PM</title>
-  </programme>
-  <programme start="20261206204500 +0000" stop="20261206210000 +0000" channel="ABC6 US">
-    <title>Action News Sports Sunday</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="ABC6 US">
-    <title>Philadelphia Celebrates The Holidays</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="ABC6 US">
-    <title>The Magnificent Mile Lights Festival</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="ABC6 US">
-    <title>9-1-1 - Disconnected</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="ABC6 US">
-    <title>Good Morning America First Look</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="ABC6 US">
-    <title>Action News 4:30 AM</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="CBS LA US">
-    <title>60 Minutes</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="CBS LA US">
-    <title>Marshals - Off the Rails</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="CBS LA US">
-    <title>Tracker - The Retreat</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="CBS LA US">
-    <title>Cupertino - Judith And Michael</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233500 +0000" channel="CBS LA US">
-    <title>CBS LA at 11pm</title>
-  </programme>
-  <programme start="20261206233500 +0000" stop="20261207000000 +0000" channel="CBS LA US">
-    <title>Sports Central</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="CBS LA US">
-    <title>Joni Table Talk</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="CBS LA US">
-    <title>Dianetics: The Adventure of You</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="CBS LA US">
-    <title>The Equalizer - D.W.B.</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206220000 +0000" channel="CW LV US">
-    <title>To Be Announced</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206223500 +0000" channel="CW LV US">
-    <title>The CW News at 10</title>
-  </programme>
-  <programme start="20261206223500 +0000" stop="20261206233500 +0000" channel="CW LV US">
-    <title>The National News Desk</title>
-  </programme>
-  <programme start="20261206233500 +0000" stop="20261207000500 +0000" channel="CW LV US">
-    <title>Seinfeld - The Keys</title>
-  </programme>
-  <programme start="20261207000500 +0000" stop="20261207010500 +0000" channel="CW LV US">
-    <title>Access Hollywood</title>
-  </programme>
-  <programme start="20261207010500 +0000" stop="20261207013500 +0000" channel="CW LV US">
-    <title>Raw Travel - Side Tripping USA</title>
-  </programme>
-  <programme start="20261207013500 +0000" stop="20261207020500 +0000" channel="CW LV US">
-    <title>Blueprint for Success - Hermene Hartman: The N'DIGO Trailblazer; Building a Bridge: United Barbadians in Georgia</title>
-  </programme>
-  <programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="FOX NY US">
-    <title>Fox 5 Sports Extra</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="FOX NY US">
-    <title>In Depth With Graham Bensinger - Chuck Lorre</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="FOX NY US">
-    <title>Raw Travel - We Heart Johannesburg, South Africa</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="FOX NY US">
-    <title>TMZ</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="FOX NY US">
-    <title>Extra</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="FOX NY US">
-    <title>Operation Smile</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="FOX NY US">
-    <title>Joint Relief Revolution</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="FOX NY US">
-    <title>Paid Programming</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="FOX NY US">
-    <title>Men's Health - All-Natural Secret for Prostate Health</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="FOX NY US">
-    <title>Good Night New York</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="FOX NY US">
-    <title>Good Day Wake Up</title>
-  </programme>
-  <programme start="20261206171500 +0000" stop="20261206203000 +0000" channel="NBC LA US">
-    <title>NFL Football - Houston Texans at Pittsburgh Steelers</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="NBC LA US">
-    <title>NBC4 Postgame Live</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="NBC LA US">
-    <title>NBC4 News @ 9pm</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="NBC LA US">
-    <title>Dateline NBC</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233500 +0000" channel="NBC LA US">
-    <title>NBC4 News at 11pm</title>
-  </programme>
-  <programme start="20261206233500 +0000" stop="20261207000000 +0000" channel="NBC LA US">
-    <title>NBC4 News at 11:35pm</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="NBC LA US">
-    <title>In Touch With Dr. Charles Stanley</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="NBC LA US">
-    <title>Tired of Aging? Super Pill's Secret to Lasting Youth And Vitality!</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="NBC LA US">
-    <title>Meet the Press</title>
-  </programme>
-  <programme start="20261206171500 +0000" stop="20261206203000 +0000" channel="NBC NY US">
-    <title>NFL Football - Houston Texans at Pittsburgh Steelers</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="NBC NY US">
-    <title>News 4 NY at 11:30</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="NBC NY US">
-    <title>Sports Final</title>
-  </programme>
-  <programme start="20261206213000 +0000" stop="20261206220000 +0000" channel="NBC NY US">
-    <title>1st Look</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="NBC NY US">
-    <title>Open House NYC</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="NBC NY US">
-    <title>Open House - Luxury in New York</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="NBC NY US">
-    <title>In Touch With Dr. Charles Stanley</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207003000 +0000" channel="NBC NY US">
-    <title>Meet the Press</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="NBC NY US">
-    <title>Early Today</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="NBC NY US">
-    <title>Early Today</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="NBC NY US">
-    <title>Today in New York</title>
-  </programme>
-  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="Telemundo 52 LA US">
-    <title>Fútbol Mexicano Primera División - Guadalajara vs. Monterrey</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206213000 +0000" channel="Telemundo 52 LA US">
-    <title>Juego de villanos</title>
-  </programme>
-  <programme start="20261206213000 +0000" stop="20261206220000 +0000" channel="Telemundo 52 LA US">
-    <title>Noticias Telemundo fin de semana</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="Telemundo 52 LA US">
-    <title>Leyla - Especial</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="Telemundo 52 LA US">
-    <title>Noticiero Telemundo 52 a las 11:00 pm</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="Telemundo 52 LA US">
-    <title>Noticias Telemundo en la noche</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="Telemundo 52 LA US">
-    <title>El pelotazo</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207013000 +0000" channel="Telemundo 52 LA US">
-    <title>El Doctor del Pueblo - A corazón abierto</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="Telemundo 52 LA US">
-    <title>Programa pagado</title>
-  </programme>
-  <programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="Telemundo Puerto Rico">
-    <title>Noticias Telemundo fin de semana</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="Telemundo Puerto Rico">
-    <title>¡Pica y Se Extiende!</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="Telemundo Puerto Rico">
-    <title>Royal Pains</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="Telemundo Puerto Rico">
-    <title>Enemigo íntimo</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="Telemundo Puerto Rico">
-    <title>La tormenta</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="Telemundo Puerto Rico">
-    <title>Historias de la Virgen morena</title>
-  </programme>
-  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="Telemundo 51 Miami US">
-    <title>Fútbol Mexicano Primera División - Guadalajara vs. Monterrey</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="Telemundo 51 Miami US">
-    <title>Noticiero 51 at 11PM en Domingo</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="Telemundo 51 Miami US">
-    <title>Noticias Telemundo en la noche</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="Telemundo 51 Miami US">
-    <title>El pelotazo</title>
-  </programme>
-  <programme start="20261206213000 +0000" stop="20261206223000 +0000" channel="Telemundo 51 Miami US">
-    <title>El Doctor del Pueblo - A corazón abierto</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="Telemundo 51 Miami US">
-    <title>Pain Relief Revealed</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207020000 +0000" channel="Telemundo 51 Miami US">
-    <title>Man on Fire</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="CNN International">
-    <title>CNN Newsroom Sunday</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="CNN International">
-    <title>CNN Newsroom Sunday</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="CNN International">
-    <title>CNN Newsroom Sunday</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="CNN International">
-    <title>World Sport</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="CNN International">
-    <title>Connecting Africa</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="CNN International">
-    <title>CNN Newsroom Sunday</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="Game Show Network East US">
-    <title>Celebrity Jeopardy!</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="Game Show Network East US">
-    <title>The Floor</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="Game Show Network East US">
-    <title>The Floor</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="Game Show Network East US">
-    <title>The Wall</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="Game Show Network East US">
-    <title>Family Feud</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="Game Show Network East US">
-    <title>Family Feud</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="Game Show Network East US">
-    <title>Family Feud Favorites</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="Game Show Network East US">
-    <title>Family Feud Favorites</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="Game Show Network East US">
-    <title>Family Feud Favorites</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="Game Show Network East US">
-    <title>Family Feud Favorites</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206203000 +0000" channel="Telemundo East US">
-    <title>Juego de Villanos</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="Telemundo East US">
-    <title>Fútbol estelar</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206230000 +0000" channel="Telemundo East US">
-    <title>Fútbol: Liga MX</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="Telemundo East US">
-    <title>Noticias Telemundo fin de semana</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="Telemundo East US">
-    <title>Noticias Telemundo fin de semana</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="Telemundo East US">
-    <title>El Pelotazo</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207013000 +0000" channel="Telemundo East US">
-    <title>El Doctor del Pueblo</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="Telemundo East US">
-    <title>Caso Cerrado</title>
-  </programme>
-  <programme start="20261206175000 +0000" stop="20261206200000 +0000" channel="TVE Internacional America 2">
-    <title>Viaje al centro de la tele. Exprés</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="TVE Internacional America 2">
-    <title>Noticias 24 Horas Telediario Internacional</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206213500 +0000" channel="TVE Internacional America 2">
-    <title>La suerte en tus manos</title>
-  </programme>
-  <programme start="20261206213500 +0000" stop="20261206224000 +0000" channel="TVE Internacional America 2">
-    <title>Cachitos de hierro y cromo</title>
-  </programme>
-  <programme start="20261206224000 +0000" stop="20261206234500 +0000" channel="TVE Internacional America 2">
-    <title>Cachitos de hierro y cromo</title>
-  </programme>
-  <programme start="20261206234500 +0000" stop="20261207000000 +0000" channel="TVE Internacional America 2">
-    <title>Plano general</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207004500 +0000" channel="TVE Internacional America 2">
-    <title>TVE América</title>
-  </programme>
-  <programme start="20261207004500 +0000" stop="20261207011500 +0000" channel="TVE Internacional America 2">
-    <title>Plano general</title>
-  </programme>
-  <programme start="20261207011500 +0000" stop="20261207015000 +0000" channel="TVE Internacional America 2">
-    <title>Metrópolis</title>
-  </programme>
-  <programme start="20261207015000 +0000" stop="20261207043500 +0000" channel="TVE Internacional America 2">
-    <title>La hora de la 1</title>
-  </programme>
-  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="Universo East US">
-    <title>Barridos y regados</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206233000 +0000" channel="Universo East US">
-    <title>Previa: Fútbol americano de la NFL</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="Universo East US">
-    <title>Caso Cerrado</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="Universo East US">
-    <title>Caso cerrado</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="Universo East US">
-    <title>Caso cerrado</title>
-  </programme>
-  <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="USA Network East US">
-    <title>Law And Order: Special Victims Unit</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="USA Network East US">
-    <title>Law And Order: Special Victims Unit</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="USA Network East US">
-    <title>Law And Order: Special Victims Unit</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="USA Network East US">
-    <title>Law And Order: Special Victims Unit</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="USA Network East US">
-    <title>Law And Order: Special Victims Unit</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="USA Network East US">
-    <title>Law And Order: Special Victims Unit</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="USA Network East US">
-    <title>Law And Order: Special Victims Unit</title>
-  </programme>
-  <programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="Tastemade US">
-    <title lang="en">Barbecue: Smoke Out</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="Tastemade US">
-    <title lang="en">Barbecue: Smoke Out</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="Tastemade US">
-    <title lang="en">Barbecue: Smoke Out</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206213000 +0000" stop="20261206220000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206213000 +0000" stop="20261206220000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="Tastemade US">
-    <title>Andrew Zimmern’s Wild Game Kitchen</title>
-  </programme>
-  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261206193000 +0200" stop="20261206200000 +0200">
-    <title lang="zh">Live: Tercer tiempo</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261206200000 +0200" stop="20261206203000 +0200">
-    <title lang="zh">Live: Fútbol estelar</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261206203000 +0200" stop="20261206230000 +0200">
-    <title lang="zh">Live: Fútbol Serie A</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261206230000 +0200" stop="20261207000000 +0200">
-    <title lang="zh">Leyla</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261207000000 +0200" stop="20261207003000 +0200">
-    <title lang="zh">Caso cerrado</title>
-  </programme>
-  <programme channel="Telemundo East US EPGpw" start="20261207003000 +0200" stop="20261207010000 +0200">
-    <title lang="zh">Noticias Telemundo fin de semana</title>
+  <programme start="20261207075800 +0000" stop="20261207085700 +0000" channel="TNT US">
+    <title>Charmed</title>
   </programme>
   <programme channel="Telemundo East US EPGpw" start="20261207010000 +0200" stop="20261207023000 +0200">
     <title lang="zh">Juego de villanos</title>
   </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261206193000 +0200" stop="20261206200000 +0200">
-    <title lang="zh">Live: Tercer tiempo</title>
-  </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261206200000 +0200" stop="20261206203000 +0200">
+  <programme channel="Telemundo East US EPGpw" start="20261207023000 +0200" stop="20261207030000 +0200">
     <title lang="zh">Live: Fútbol estelar</title>
   </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261206203000 +0200" stop="20261206230000 +0200">
-    <title lang="zh">Live: Fútbol Serie A</title>
+  <programme channel="Telemundo East US EPGpw" start="20261207030000 +0200" stop="20261207050000 +0200">
+    <title lang="zh">Live: Fútbol Mexicano Primera División</title>
   </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261206230000 +0200" stop="20261206233000 +0200">
-    <title lang="zh">El reino animal de Mutual of Omaha: Protegiendo la naturaleza</title>
+  <programme channel="Telemundo East US EPGpw" start="20261207050000 +0200" stop="20261207053000 +0200">
+    <title lang="zh">Noticias Telemundo fin de semana</title>
   </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261206233000 +0200" stop="20261207000000 +0200">
-    <title lang="zh">El reino animal de Mutual of Omaha: Protegiendo la naturaleza</title>
+  <programme channel="Telemundo East US EPGpw" start="20261207053000 +0200" stop="20261207060000 +0200">
+    <title lang="zh">Noticias Telemundo en la noche</title>
   </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261207000000 +0200" stop="20261207003000 +0200">
+  <programme channel="Telemundo East US EPGpw" start="20261207060000 +0200" stop="20261207063000 +0200">
+    <title lang="zh">El pelotazo</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261207063000 +0200" stop="20261207073000 +0200">
+    <title lang="zh">El Doctor del Pueblo</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261207073000 +0200" stop="20261207080000 +0200">
     <title lang="zh">Caso cerrado</title>
   </programme>
-  <programme channel="Telemundo West US EPGpw" start="20261207003000 +0200" stop="20261207010000 +0200">
-    <title lang="zh">Noticias Telemundo fin de semana</title>
+  <programme channel="Telemundo East US EPGpw" start="20261207080000 +0200" stop="20261207110000 +0200">
+    <title lang="zh">Man on Fire</title>
   </programme>
   <programme channel="Telemundo West US EPGpw" start="20261207010000 +0200" stop="20261207023000 +0200">
     <title lang="zh">Juego de villanos</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261207023000 +0200" stop="20261207030000 +0200">
+    <title lang="zh">Live: Fútbol estelar</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261207030000 +0200" stop="20261207050000 +0200">
+    <title lang="zh">Live: Fútbol Mexicano Primera División</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261207050000 +0200" stop="20261207063000 +0200">
+    <title lang="zh">Juego de villanos</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261207063000 +0200" stop="20261207070000 +0200">
+    <title lang="zh">Noticias Telemundo fin de semana</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261207070000 +0200" stop="20261207080000 +0200">
+    <title lang="zh">Leyla</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261207080000 +0200" stop="20261207083000 +0200">
+    <title lang="zh">Noticias Telemundo fin de semana</title>
   </programme>
 </tv>
