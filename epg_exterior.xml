@@ -1,16 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator_info_name="EPG Aggregator - epg_exterior">
-  <channel id="AMC US">
-    <display-name>AMC US</display-name>
-  </channel>
-  <channel id="QVC US">
-    <display-name>QVC US</display-name>
-  </channel>
-  <channel id="Tastemade US">
-    <display-name>Tastemade US</display-name>
-  </channel>
-  <channel id="TNT US">
-    <display-name>TNT US</display-name>
+  <channel id="TVE Internacional America">
+    <display-name>TVE Internacional America</display-name>
   </channel>
   <channel id="CBC News Network CA">
     <display-name>CBC News Network CA</display-name>
@@ -24,223 +15,349 @@
   <channel id="Ici RDI">
     <display-name>Ici RDI</display-name>
   </channel>
-  <channel id="TVE Internacional America">
-    <display-name>TVE Internacional America</display-name>
+  <channel id="AMC US">
+    <display-name>AMC US</display-name>
   </channel>
-  <programme start="20261207093500 +0000" stop="20261207135500 +0000" channel="TVE Internacional America">
+  <channel id="QVC US">
+    <display-name>QVC US</display-name>
+  </channel>
+  <channel id="Tastemade US">
+    <display-name>Tastemade US</display-name>
+  </channel>
+  <channel id="TNT US">
+    <display-name>TNT US</display-name>
+  </channel>
+  <channel id="Azteca Internacional">
+    <display-name>Azteca Internacional</display-name>
+  </channel>
+  <channel id="Canal Once Int">
+    <display-name>Canal Once Int</display-name>
+  </channel>
+  <channel id="Telemundo East US EPGpw">
+    <display-name>Telemundo East US EPGpw</display-name>
+  </channel>
+  <channel id="Telemundo West US EPGpw">
+    <display-name>Telemundo West US EPGpw</display-name>
+  </channel>
+  <programme start="20261208025500 +0000" stop="20261208041000 +0000" channel="TVE Internacional America">
+    <title>El escondite</title>
+  </programme>
+  <programme start="20261208041000 +0000" stop="20261208052500 +0000" channel="TVE Internacional America">
+    <title>Cachitos de hierro y cromo</title>
+  </programme>
+  <programme start="20261208052500 +0000" stop="20261208063500 +0000" channel="TVE Internacional America">
+    <title>Cachitos de hierro y cromo</title>
+  </programme>
+  <programme start="20261208063500 +0000" stop="20261208063800 +0000" channel="TVE Internacional America">
+    <title>Esto es España</title>
+  </programme>
+  <programme start="20261208063800 +0000" stop="20261208065000 +0000" channel="TVE Internacional America">
+    <title>Esto es España</title>
+  </programme>
+  <programme start="20261208065000 +0000" stop="20261208093500 +0000" channel="TVE Internacional America">
+    <title>La hora de la 1</title>
+  </programme>
+  <programme start="20261208093500 +0000" stop="20261208135500 +0000" channel="TVE Internacional America">
     <title>Mañaneros 360</title>
   </programme>
-  <programme start="20261207135500 +0000" stop="20261207143500 +0000" channel="TVE Internacional America">
-    <title>Telediario 1ª edición</title>
+  <programme start="20261208023000 +0000" stop="20261208043000 +0000" channel="CBC News Network CA">
+    <title>Canada Votes: Byelection Night</title>
   </programme>
-  <programme start="20261207143500 +0000" stop="20261207144000 +0000" channel="TVE Internacional America">
-    <title>Deportes</title>
+  <programme start="20261208043000 +0000" stop="20261208050000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
-  <programme start="20261207144000 +0000" stop="20261207165500 +0000" channel="TVE Internacional America">
-    <title>Directo al Grano</title>
+  <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
-  <programme start="20261207165500 +0000" stop="20261207175500 +0000" channel="TVE Internacional America">
-    <title>El cazador</title>
+  <programme start="20261208060000 +0000" stop="20261208070000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
-  <programme start="20261207175500 +0000" stop="20261207184500 +0000" channel="TVE Internacional America">
-    <title>Saber y ganar</title>
+  <programme start="20261208070000 +0000" stop="20261208080000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
-  <programme start="20261207110000 +0000" stop="20261207150000 +0000" channel="CBC News Network CA">
-    <title>CBC Morning Live With David Common</title>
+  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
-  <programme start="20261207150000 +0000" stop="20261207180000 +0000" channel="CBC News Network CA">
-    <title>CBC Newsroom With Aarti Pole</title>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="CBC News Network CA">
+    <title>The National</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207220000 +0000" channel="CBC News Network CA">
-    <title>CBC Newsroom with Andrew Nichols - Live from Toronto</title>
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="CityNews Toronto">
-    <title>Breakfast Television</title>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="CityNews Toronto">
-    <title>Breakfast Television</title>
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207220000 +0000" channel="CityNews Toronto">
+  <programme start="20261208000000 +0000" stop="20261208040000 +0000" channel="CityNews Toronto">
     <title>CityNews 24/7</title>
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="Global News CA">
-    <title>Global News Morning</title>
+  <programme start="20261208040000 +0000" stop="20261208050000 +0000" channel="CityNews Toronto">
+    <title>CityNews Tonight</title>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Global News CA">
-    <title>Global News Morning</title>
+  <programme start="20261208050000 +0000" stop="20261208110000 +0000" channel="CityNews Toronto">
+    <title>CityNews 24/7 Overnight</title>
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="Global News CA">
-    <title>Global News Morning</title>
+  <programme start="20261208033000 +0000" stop="20261208043000 +0000" channel="Global News CA">
+    <title>Global BC Presents: Bob Rennie</title>
   </programme>
-  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="Global News CA">
-    <title>Global News Morning</title>
+  <programme start="20261208043000 +0000" stop="20261208050000 +0000" channel="Global News CA">
+    <title>Global News on BC1</title>
   </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="Global News CA">
-    <title>BC 1 News</title>
+  <programme start="20261208050000 +0000" stop="20261208053000 +0000" channel="Global News CA">
+    <title>BC1 News Evening</title>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="Global News CA">
-    <title>BC 1 News</title>
+  <programme start="20261208053000 +0000" stop="20261208060000 +0000" channel="Global News CA">
+    <title>Global National</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="Global News CA">
-    <title>BC 1 News</title>
+  <programme start="20261208060000 +0000" stop="20261208070500 +0000" channel="Global News CA">
+    <title>Global News at 11</title>
   </programme>
-  <programme start="20261207105900 +0000" stop="20261207140000 +0000" channel="Ici RDI">
-    <title>Première ligne</title>
+  <programme start="20261208070500 +0000" stop="20261208080000 +0000" channel="Global News CA">
+    <title>Global News at 11</title>
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="Ici RDI">
-    <title>L'agenda</title>
+  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="Global News CA">
+    <title>Global News at 11</title>
   </programme>
-  <programme start="20261207143000 +0000" stop="20261207163000 +0000" channel="Ici RDI">
-    <title>L'info maintenant</title>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="Global News CA">
+    <title>Global News at 11</title>
   </programme>
-  <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="Ici RDI">
-    <title>Isabelle Richer</title>
+  <programme start="20261208010000 +0000" stop="20261208050000 +0000" channel="Ici RDI">
+    <title>Élections partielles fédérales</title>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207173000 +0000" channel="Ici RDI">
-    <title>Le téléjournal midi</title>
+  <programme start="20261208050000 +0000" stop="20261208053000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207173000 +0000" stop="20261207185800 +0000" channel="Ici RDI">
-    <title>Mordus de politique</title>
+  <programme start="20261208053000 +0000" stop="20261208060000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207123000 +0000" stop="20261207154500 +0000" channel="AMC US">
-    <title>As Good as It Gets</title>
+  <programme start="20261208060000 +0000" stop="20261208063000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207123000 +0000" stop="20261207130000 +0000" channel="AMC US">
-    <title lang="en">Paid Programming</title>
+  <programme start="20261208063000 +0000" stop="20261208070000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261207133000 +0000" channel="AMC US">
-    <title lang="en">Overwhelmed with IRS Debt? Keys to Resolving Tax Debt</title>
+  <programme start="20261208070000 +0000" stop="20261208073000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="AMC US">
-    <title lang="en">Paid Programming</title>
+  <programme start="20261208073000 +0000" stop="20261208080000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="AMC US">
-    <title lang="en">The Leprechauns' Christmas Gold</title>
+  <programme start="20261208080000 +0000" stop="20261208083000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207143000 +0000" stop="20261207173000 +0000" channel="AMC US">
-    <title lang="en">A League of Their Own</title>
+  <programme start="20261208083000 +0000" stop="20261208090000 +0000" channel="Ici RDI">
+    <title>Le national</title>
   </programme>
-  <programme start="20261207154500 +0000" stop="20261207181500 +0000" channel="AMC US">
-    <title>Last Holiday</title>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="Ici RDI">
+    <title>Zone économie</title>
   </programme>
-  <programme start="20261207173000 +0000" stop="20261207204500 +0000" channel="AMC US">
-    <title lang="en">As Good as It Gets</title>
+  <programme start="20261208020000 +0000" stop="20261208050000 +0000" channel="AMC US">
+    <title>Pearl Harbor</title>
   </programme>
-  <programme start="20261207181500 +0000" stop="20261207210000 +0000" channel="AMC US">
-    <title>Red One</title>
+  <programme start="20261208050000 +0000" stop="20261208070000 +0000" channel="AMC US">
+    <title>Four Christmases</title>
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="QVC US">
-    <title>Q Check – A Big Deal</title>
+  <programme start="20261208070000 +0000" stop="20261208100000 +0000" channel="AMC US">
+    <title>Pearl Harbor</title>
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="QVC US">
-    <title lang="en">Fashion Deals With Leah Williams</title>
+  <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="QVC US">
+    <title>Peace Love World – Fashion</title>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="QVC US">
-    <title>Philosophy — Beauty</title>
+  <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="QVC US">
+    <title lang="en">Peace Love World - Fashion</title>
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="QVC US">
-    <title>Belle by Kim Gravel — Fashion</title>
+  <programme start="20261208040000 +0000" stop="20261208050000 +0000" channel="QVC US">
+    <title>Giftathon Weekend</title>
   </programme>
-  <programme start="20261207140000 +0000" stop="20261207170000 +0000" channel="QVC US">
-    <title lang="en">Belle by Kim Gravel -- Fashion</title>
+  <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="QVC US">
+    <title>Dr. Denese SkinScience</title>
   </programme>
-  <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="QVC US">
-    <title>LOGO by Lori Goldstein</title>
+  <programme start="20261208060000 +0000" stop="20261208070000 +0000" channel="QVC US">
+    <title>Aimee Kestenberg Collection</title>
   </programme>
-  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="QVC US">
-    <title lang="en">Q Check - A Big Deal</title>
+  <programme start="20261208070000 +0000" stop="20261208080000 +0000" channel="QVC US">
+    <title>Patricia Nash Handbags</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="QVC US">
-    <title>PM Style With Amy Stran</title>
+  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="QVC US">
+    <title>Dr. Denese SkinScience</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="QVC US">
-    <title lang="en">Philosophy -- Beauty</title>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="QVC US">
+    <title>Peace Love World – Fashion</title>
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="Tastemade US">
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="QVC US">
+    <title lang="en">Peace Love World - Fashion</title>
+  </programme>
+  <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="Tastemade US">
     <title>Jamie Oliver’s One-Pan Christmas</title>
   </programme>
-  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="Tastemade US">
-    <title lang="en">Jamie Oliver's Feasts for Less</title>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Tastemade US">
-    <title>Jamie Oliver’s One-Pan Christmas</title>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Tastemade US">
-    <title lang="en">Jamie Oliver's Feasts for Less</title>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="Tastemade US">
-    <title>Jamie Oliver’s One-Pan Wonders</title>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="Tastemade US">
-    <title lang="en">Jamie Oliver's Feasts for Less</title>
-  </programme>
-  <programme start="20261207143000 +0000" stop="20261207150000 +0000" channel="Tastemade US">
-    <title>Jamie Oliver’s One-Pan Wonders</title>
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="Tastemade US">
-    <title>Jamie Oliver’s One-Pan Wonders</title>
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="Tastemade US">
-    <title lang="en">Jamie Oliver's Feasts for Less</title>
-  </programme>
-  <programme start="20261207153000 +0000" stop="20261207160000 +0000" channel="Tastemade US">
-    <title>Jamie Oliver’s One-Pan Wonders</title>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="Tastemade US">
-    <title>Jamie Oliver’s One-Pan Wonders</title>
-  </programme>
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="Tastemade US">
-    <title lang="en">Jamie Oliver's Feasts for Less</title>
-  </programme>
-  <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="Tastemade US">
-    <title>Jamie Oliver’s One-Pan Wonders</title>
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207173000 +0000" channel="Tastemade US">
-    <title>Jamie Oliver’s One-Pan Wonders</title>
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207180000 +0000" channel="Tastemade US">
+  <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="Tastemade US">
     <title lang="en">Jamie Oliver's One-Pan Christmas</title>
   </programme>
-  <programme start="20261207173000 +0000" stop="20261207180000 +0000" channel="Tastemade US">
+  <programme start="20261208040000 +0000" stop="20261208043000 +0000" channel="Tastemade US">
     <title>Jamie Oliver’s One-Pan Wonders</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="Tastemade US">
+  <programme start="20261208040000 +0000" stop="20261208043000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208043000 +0000" stop="20261208050000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208043000 +0000" stop="20261208050000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208053000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208053000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208053000 +0000" stop="20261208060000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208053000 +0000" stop="20261208060000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261208063000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261208063000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208063000 +0000" stop="20261208070000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208063000 +0000" stop="20261208070000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208070000 +0000" stop="20261208073000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208070000 +0000" stop="20261208073000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208073000 +0000" stop="20261208080000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208073000 +0000" stop="20261208080000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Wonders</title>
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="Tastemade US">
     <title>Jamie Oliver’s One-Pan Christmas</title>
   </programme>
-  <programme start="20261207180000 +0000" stop="20261207190000 +0000" channel="Tastemade US">
+  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="Tastemade US">
     <title lang="en">Jamie Oliver's One-Pan Christmas</title>
   </programme>
-  <programme start="20261207115400 +0000" stop="20261207125300 +0000" channel="TNT US">
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="Tastemade US">
+    <title>Jamie Oliver’s One-Pan Christmas</title>
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver's One-Pan Christmas</title>
+  </programme>
+  <programme start="20261208031500 +0000" stop="20261208053000 +0000" channel="TNT US">
+    <title>Beetlejuice Beetlejuice</title>
+  </programme>
+  <programme start="20261208053000 +0000" stop="20261208080000 +0000" channel="TNT US">
+    <title>Shazam! Fury of the Gods</title>
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="TNT US">
     <title>Cold Case</title>
   </programme>
-  <programme start="20261207115900 +0000" stop="20261207125800 +0000" channel="TNT US">
-    <title lang="en">Charmed</title>
-  </programme>
-  <programme start="20261207125300 +0000" stop="20261207135300 +0000" channel="TNT US">
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="TNT US">
     <title>Cold Case</title>
   </programme>
-  <programme start="20261207125800 +0000" stop="20261207135700 +0000" channel="TNT US">
-    <title lang="en">Charmed</title>
+  <programme start="20261208033000 +0000" stop="20261208043000 +0000" channel="Azteca Internacional">
+    <title lang="en">Lo que la gente cuenta</title>
   </programme>
-  <programme start="20261207135300 +0000" stop="20261207162300 +0000" channel="TNT US">
-    <title>Jumanji: Welcome to the Jungle</title>
+  <programme start="20261208043000 +0000" stop="20261208053000 +0000" channel="Azteca Internacional">
+    <title lang="en">Noticiero Hechos</title>
   </programme>
-  <programme start="20261207135700 +0000" stop="20261207145600 +0000" channel="TNT US">
-    <title lang="en">Charmed</title>
+  <programme start="20261208053000 +0000" stop="20261208063000 +0000" channel="Azteca Internacional">
+    <title lang="en">El otro México</title>
   </programme>
-  <programme start="20261207145600 +0000" stop="20261207155500 +0000" channel="TNT US">
-    <title lang="en">Cold Case</title>
+  <programme start="20261208063000 +0000" stop="20261208070000 +0000" channel="Azteca Internacional">
+    <title lang="en">AQC</title>
   </programme>
-  <programme start="20261207155500 +0000" stop="20261207165400 +0000" channel="TNT US">
-    <title lang="en">Cold Case</title>
+  <programme start="20261208070000 +0000" stop="20261208080000 +0000" channel="Azteca Internacional">
+    <title lang="en">Ventaneando</title>
   </programme>
-  <programme start="20261207162300 +0000" stop="20261207190400 +0000" channel="TNT US">
-    <title>Jumanji: The Next Level</title>
+  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="Azteca Internacional">
+    <title lang="en">Mujeres rompiendo el silencio</title>
   </programme>
-  <programme start="20261207165400 +0000" stop="20261207175300 +0000" channel="TNT US">
-    <title lang="en">Cold Case</title>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="Azteca Internacional">
+    <title lang="en">Rutas de la vida</title>
   </programme>
-  <programme start="20261207175300 +0000" stop="20261207185300 +0000" channel="TNT US">
-    <title lang="en">Cold Case</title>
+  <programme start="20261208030000 +0000" stop="20261208040000 +0000" channel="Canal Once Int">
+    <title lang="en">Punto de referencia, tu noticiero</title>
+  </programme>
+  <programme start="20261208040000 +0000" stop="20261208050000 +0000" channel="Canal Once Int">
+    <title lang="en">Masiosare</title>
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208064500 +0000" channel="Canal Once Int">
+    <title lang="en">Película</title>
+  </programme>
+  <programme start="20261208064500 +0000" stop="20261208064700 +0000" channel="Canal Once Int">
+    <title lang="en">Himno nacional</title>
+  </programme>
+  <programme start="20261208064700 +0000" stop="20261208070000 +0000" channel="Canal Once Int">
+    <title lang="en">Historia del pueblo mexicano</title>
+  </programme>
+  <programme start="20261208070000 +0000" stop="20261208080000 +0000" channel="Canal Once Int">
+    <title lang="en">Soy tu fan</title>
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208080200 +0000" channel="Canal Once Int">
+    <title lang="en">Himno nacional</title>
+  </programme>
+  <programme start="20261208080200 +0000" stop="20261208083000 +0000" channel="Canal Once Int">
+    <title lang="en">Manos de artesano</title>
+  </programme>
+  <programme start="20261208083000 +0000" stop="20261208090000 +0000" channel="Canal Once Int">
+    <title lang="en">¿Quién era David Alfaro Siqueiros?</title>
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="Canal Once Int">
+    <title lang="en">Paramédicos</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208030000 +0200" stop="20261208040000 +0200">
+    <title lang="zh">Sin senos sí hay paraíso</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208040000 +0200" stop="20261208050000 +0200">
+    <title lang="zh">Leyla</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208050000 +0200" stop="20261208053500 +0200">
+    <title lang="zh">Noticias Telemundo</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208053500 +0200" stop="20261208060000 +0200">
+    <title lang="zh">Noticias Telemundo en la noche</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208060000 +0200" stop="20261208063000 +0200">
+    <title lang="zh">El pelotazo</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208063000 +0200" stop="20261208073000 +0200">
+    <title lang="zh">Leyla</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208073000 +0200" stop="20261208080000 +0200">
+    <title lang="zh">Caso cerrado</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208080000 +0200" stop="20261208090000 +0200">
+    <title lang="zh">En casa con Telemundo</title>
+  </programme>
+  <programme channel="Telemundo East US EPGpw" start="20261208090000 +0200" stop="20261208100000 +0200">
+    <title lang="zh">En casa con Telemundo</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261208033000 +0200" stop="20261208040000 +0200">
+    <title lang="zh">Noticias Telemundo</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261208040000 +0200" stop="20261208060000 +0200">
+    <title lang="zh">Juego de villanos</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261208060000 +0200" stop="20261208070000 +0200">
+    <title lang="zh">Sin senos sí hay paraíso</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261208070000 +0200" stop="20261208080000 +0200">
+    <title lang="zh">Leyla</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261208080000 +0200" stop="20261208083500 +0200">
+    <title lang="zh">Noticias Telemundo</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261208083500 +0200" stop="20261208090000 +0200">
+    <title lang="zh">Noticias Telemundo en la noche</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261208090000 +0200" stop="20261208093000 +0200">
+    <title lang="zh">El pelotazo</title>
+  </programme>
+  <programme channel="Telemundo West US EPGpw" start="20261208093000 +0200" stop="20261208103000 +0200">
+    <title lang="zh">Leyla</title>
   </programme>
 </tv>
