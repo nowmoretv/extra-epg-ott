@@ -312,2212 +312,2119 @@
   <channel id="Africanews">
     <display-name>Africanews</display-name>
   </channel>
-  <programme start="20261214065000 +0000" stop="20261214093500 +0000" channel="TVE Internacional America">
+  <programme start="20261215065000 +0000" stop="20261215093500 +0000" channel="TVE Internacional America">
     <title>La hora de la 1</title>
   </programme>
-  <programme start="20261214093500 +0000" stop="20261214132000 +0000" channel="TVE Internacional America">
+  <programme start="20261215093500 +0000" stop="20261215132000 +0000" channel="TVE Internacional America">
     <title>Mañaneros 360</title>
   </programme>
-  <programme start="20261214132000 +0000" stop="20261214135500 +0000" channel="TVE Internacional America">
+  <programme start="20261215132000 +0000" stop="20261215135500 +0000" channel="TVE Internacional America">
     <title>Mañaneros 360</title>
   </programme>
-  <programme start="20261214135500 +0000" stop="20261214143000 +0000" channel="TVE Internacional America">
+  <programme start="20261215135500 +0000" stop="20261215143000 +0000" channel="TVE Internacional America">
     <title>Telediario 1ª edición</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214143500 +0000" channel="TVE Internacional America">
+  <programme start="20261215143000 +0000" stop="20261215143500 +0000" channel="TVE Internacional America">
     <title>Deportes</title>
   </programme>
-  <programme start="20261214143500 +0000" stop="20261214144000 +0000" channel="TVE Internacional America">
+  <programme start="20261215143500 +0000" stop="20261215144000 +0000" channel="TVE Internacional America">
     <title>El tiempo</title>
   </programme>
-  <programme start="20261214144000 +0000" stop="20261214144300 +0000" channel="TVE Internacional America">
+  <programme start="20261215144000 +0000" stop="20261215145000 +0000" channel="TVE Internacional America">
     <title>Aquí la Tierra</title>
   </programme>
-  <programme start="20261214144300 +0000" stop="20261214145000 +0000" channel="TVE Internacional America">
-    <title>Aquí la Tierra</title>
-  </programme>
-  <programme start="20261214145000 +0000" stop="20261214170000 +0000" channel="TVE Internacional America">
+  <programme start="20261215145000 +0000" stop="20261215165000 +0000" channel="TVE Internacional America">
     <title>Directo al Grano</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="CBC News Network CA">
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="CBC News Network CA">
     <title>The National</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="CBC News Network CA">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="CBC News Network CA">
     <title>The National</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214150000 +0000" channel="CBC News Network CA">
+  <programme start="20261215110000 +0000" stop="20261215150000 +0000" channel="CBC News Network CA">
     <title>CBC Morning Live With David Common</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214180000 +0000" channel="CBC News Network CA">
+  <programme start="20261215150000 +0000" stop="20261215180000 +0000" channel="CBC News Network CA">
     <title>CBC Newsroom With Aarti Pole</title>
   </programme>
-  <programme start="20261214050000 +0000" stop="20261214110000 +0000" channel="CityNews Toronto">
+  <programme start="20261215050000 +0000" stop="20261215110000 +0000" channel="CityNews Toronto">
     <title>CityNews 24/7 Overnight</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="CityNews Toronto">
+  <programme start="20261215110000 +0000" stop="20261215130000 +0000" channel="CityNews Toronto">
     <title>Breakfast Television</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="CityNews Toronto">
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="CityNews Toronto">
     <title>Breakfast Television</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214220000 +0000" channel="CityNews Toronto">
+  <programme start="20261215150000 +0000" stop="20261215220000 +0000" channel="CityNews Toronto">
     <title>CityNews 24/7</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Global News CA">
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Global News CA">
     <title>Global News at 11</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Global News CA">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Global News CA">
     <title>Global News at 11</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Global News CA">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Global News CA">
     <title>Global News at 11</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Global News CA">
-    <title>Global News at 11</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Global News CA">
-    <title>Global News at 11</title>
-  </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Global News CA">
-    <title>Global News at 11</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Global News CA">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Global News CA">
     <title>Global News Morning</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Global News CA">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Global News CA">
     <title>Global News Morning</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Global News CA">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Global News CA">
     <title>Global News Morning</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Global News CA">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Global News CA">
     <title>Global News Morning</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Ici RDI">
-    <title>Le téléjournal avec Claudine Bourbonnais</title>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Ici RDI">
+    <title>Zone économie</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Ici RDI">
-    <title>Le national</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214103400 +0000" channel="Ici RDI">
+  <programme start="20261215100000 +0000" stop="20261215103400 +0000" channel="Ici RDI">
     <title>Le 64'</title>
   </programme>
-  <programme start="20261214103400 +0000" stop="20261214105900 +0000" channel="Ici RDI">
+  <programme start="20261215103400 +0000" stop="20261215105900 +0000" channel="Ici RDI">
     <title>À la une</title>
   </programme>
-  <programme start="20261214105900 +0000" stop="20261214140000 +0000" channel="Ici RDI">
+  <programme start="20261215105900 +0000" stop="20261215140000 +0000" channel="Ici RDI">
     <title>Première ligne</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Ici RDI">
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Ici RDI">
     <title>L'agenda</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214163000 +0000" channel="Ici RDI">
+  <programme start="20261215143000 +0000" stop="20261215163000 +0000" channel="Ici RDI">
     <title>L'info maintenant</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214094700 +0000" channel="Savoir Media CA">
+  <programme start="20261215090000 +0000" stop="20261215094700 +0000" channel="Savoir Media CA">
     <title>L'architecture des possibles</title>
   </programme>
-  <programme start="20261214094700 +0000" stop="20261214100000 +0000" channel="Savoir Media CA">
+  <programme start="20261215094700 +0000" stop="20261215100000 +0000" channel="Savoir Media CA">
     <title>Format économique</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214102600 +0000" channel="Savoir Media CA">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Savoir Media CA">
     <title>Les patientes</title>
   </programme>
-  <programme start="20261214102600 +0000" stop="20261214103000 +0000" channel="Savoir Media CA">
-    <title>La clinique des mots</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Savoir Media CA">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Savoir Media CA">
     <title>Innover durablement</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Savoir Media CA">
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Savoir Media CA">
     <title>De la scie au bistouri</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214114700 +0000" channel="Savoir Media CA">
+  <programme start="20261215113000 +0000" stop="20261215114900 +0000" channel="Savoir Media CA">
     <title>Décarboner autrement</title>
   </programme>
-  <programme start="20261214114700 +0000" stop="20261214120000 +0000" channel="Savoir Media CA">
-    <title>Format économique</title>
+  <programme start="20261215114900 +0000" stop="20261215115500 +0000" channel="Savoir Media CA">
+    <title>Journée de prof</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Savoir Media CA">
+  <programme start="20261215115500 +0000" stop="20261215120000 +0000" channel="Savoir Media CA">
+    <title>La clinique des mots</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="Savoir Media CA">
     <title>Puissance au menu</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Savoir Media CA">
+  <programme start="20261215123000 +0000" stop="20261215125600 +0000" channel="Savoir Media CA">
     <title>La vie continue</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214132400 +0000" channel="Savoir Media CA">
+  <programme start="20261215125600 +0000" stop="20261215130000 +0000" channel="Savoir Media CA">
+    <title>La clinique des mots</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Savoir Media CA">
     <title>Hélène reste en forme</title>
   </programme>
-  <programme start="20261214132400 +0000" stop="20261214133000 +0000" channel="Savoir Media CA">
-    <title>Créateurs de demain</title>
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214135100 +0000" channel="Savoir Media CA">
+  <programme start="20261215133000 +0000" stop="20261215135100 +0000" channel="Savoir Media CA">
     <title>Kebec</title>
   </programme>
-  <programme start="20261214135100 +0000" stop="20261214140000 +0000" channel="Savoir Media CA">
+  <programme start="20261215135100 +0000" stop="20261215140000 +0000" channel="Savoir Media CA">
     <title>Parlons job</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214144700 +0000" channel="Savoir Media CA">
-    <title>La course à l'or bleu</title>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Savoir Media CA">
+    <title>Bâtisseurs - les grandes figures de notre histoire économique</title>
   </programme>
-  <programme start="20261214144700 +0000" stop="20261214150000 +0000" channel="Savoir Media CA">
-    <title>Format économique</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Savoir Media CA">
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Savoir Media CA">
     <title>Art actuel</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Azteca 7">
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Savoir Media CA">
+    <title>Les patientes</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Azteca 7">
     <title>Inova</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Azteca 7">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Azteca 7">
     <title>Inova</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Azteca 7">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Azteca 7">
     <title>Inova</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Azteca 7">
-    <title>Inova</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214111500 +0000" channel="Azteca 7">
+  <programme start="20261215110000 +0000" stop="20261215111500 +0000" channel="Azteca 7">
     <title>Barras de ajuste</title>
   </programme>
-  <programme start="20261214111500 +0000" stop="20261214113000 +0000" channel="Azteca 7">
+  <programme start="20261215111500 +0000" stop="20261215113000 +0000" channel="Azteca 7">
     <title>RTC</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Azteca 7">
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Azteca 7">
     <title>Inova</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Azteca 7">
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="Azteca 7">
     <title>Bernard Bear</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Azteca 7">
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Azteca 7">
     <title>Daniel Tigre</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="Azteca 7">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Azteca 7">
     <title>Spidey y sus sorprendentes amigos</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Azteca 7">
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Azteca 7">
     <title>La casa de Mickey Mouse</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Azteca 7">
-    <title>De campamento con Snoopy</title>
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Azteca 7">
+    <title>Snoopy, el astronauta</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Azteca 7">
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Azteca 7">
     <title>Bluey</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Azteca 7">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Azteca 7">
     <title>Masha y el oso</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214093000 +0000" channel="Canal 6 Multimedios">
-    <title>El Curubito</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="Canal 6 Multimedios">
+  <programme start="20261215093000 +0000" stop="20261215103000 +0000" channel="Canal 6 Multimedios">
     <title>Chismorreo</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Canal 6 Multimedios">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Canal 6 Multimedios">
     <title>C4 en Alerta CDMX</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Canal 6 Multimedios">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Canal 6 Multimedios">
     <title>Telediario Express CDMX</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="Canal 6 Multimedios">
+  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="Canal 6 Multimedios">
     <title>Telediario Matutino CDMX</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214160000 +0000" channel="Canal 6 Multimedios">
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="Canal 6 Multimedios">
     <title>Telediario Matutino CDMX</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Imagen TV MX">
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Imagen TV MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Imagen TV MX">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Imagen TV MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Imagen TV MX">
+  <programme start="20261215103000 +0000" stop="20261215111500 +0000" channel="Imagen TV MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Imagen TV MX">
-    <title>CV directo</title>
+  <programme start="20261215111500 +0000" stop="20261215123000 +0000" channel="Imagen TV MX">
+    <title>Imagen noticias</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214123000 +0000" channel="Imagen TV MX">
-    <title>CV directo</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214140000 +0000" channel="Imagen TV MX">
+  <programme start="20261215123000 +0000" stop="20261215140000 +0000" channel="Imagen TV MX">
     <title>Imagen noticias con Francisco Zea</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214153000 +0000" channel="Imagen TV MX">
+  <programme start="20261215140000 +0000" stop="20261215153000 +0000" channel="Imagen TV MX">
     <title>Noticiero DPC</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Nu9ve MX">
+  <programme start="20261215153000 +0000" stop="20261215180000 +0000" channel="Imagen TV MX">
+    <title>Sale el sol</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Nu9ve MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Nu9ve MX">
-    <title>CV directo</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Nu9ve MX">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Nu9ve MX">
     <title>Especiales de RTC</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Nu9ve MX">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Nu9ve MX">
     <title>Inova</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Nu9ve MX">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Nu9ve MX">
     <title>Crónicas</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Nu9ve MX">
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="Nu9ve MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Nu9ve MX">
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Nu9ve MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="Nu9ve MX">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Nu9ve MX">
     <title>Inova</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Nu9ve MX">
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Nu9ve MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Nu9ve MX">
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Nu9ve MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Nu9ve MX">
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Nu9ve MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Nu9ve MX">
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Nu9ve MX">
     <title>CV directo</title>
   </programme>
-  <programme start="20261214084000 +0000" stop="20261214093000 +0000" channel="Las Estrellas Europa MX">
-    <title>La Rosa de Guadalupe</title>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Nu9ve MX">
+    <title>Crónicas</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214102000 +0000" channel="Las Estrellas Europa MX">
+  <programme start="20261215093000 +0000" stop="20261215102000 +0000" channel="Las Estrellas Europa MX">
     <title>Mi Rival</title>
   </programme>
-  <programme start="20261214102000 +0000" stop="20261214111000 +0000" channel="Las Estrellas Europa MX">
+  <programme start="20261215102000 +0000" stop="20261215111000 +0000" channel="Las Estrellas Europa MX">
     <title>El renacer de luna</title>
   </programme>
-  <programme start="20261214111000 +0000" stop="20261214120000 +0000" channel="Las Estrellas Europa MX">
+  <programme start="20261215111000 +0000" stop="20261215120000 +0000" channel="Las Estrellas Europa MX">
     <title>La Rosa de Guadalupe</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Las Estrellas Europa MX">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Las Estrellas Europa MX">
     <title>Las noticias, con Danielle Dithurbide</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="Las Estrellas Europa MX">
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="Las Estrellas Europa MX">
     <title>Despierta con Loret</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214165000 +0000" channel="Las Estrellas Europa MX">
+  <programme start="20261215150000 +0000" stop="20261215165000 +0000" channel="Las Estrellas Europa MX">
     <title>El chavo del ocho</title>
   </programme>
-  <programme start="20261214081500 +0000" stop="20261214104500 +0000" channel="AMC US">
-    <title lang="en">Splash</title>
+  <programme start="20261215083000 +0000" stop="20261215103000 +0000" channel="AMC US">
+    <title lang="en">Four Christmases</title>
   </programme>
-  <programme start="20261214091500 +0000" stop="20261214111500 +0000" channel="AMC US">
-    <title>Scrooged</title>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="AMC US">
+    <title>Elf</title>
   </programme>
-  <programme start="20261214104500 +0000" stop="20261214105500 +0000" channel="AMC US">
-    <title lang="en">The Three Stooges</title>
-  </programme>
-  <programme start="20261214105500 +0000" stop="20261214110000 +0000" channel="AMC US">
-    <title lang="en">The Three Stooges</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="AMC US">
-    <title lang="en">Paid Programming</title>
-  </programme>
-  <programme start="20261214111500 +0000" stop="20261214131500 +0000" channel="AMC US">
-    <title>Planes, Trains and Automobiles</title>
-  </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="AMC US">
-    <title lang="en">Inogen Portable Oxygen - No More Tanks!</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="AMC US">
-    <title lang="en">Pain Relief with Dr. Ho: Discover the Power of Passive Motion Exercise</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="AMC US">
-    <title lang="en">Bathroom Makeover</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="AMC US">
-    <title lang="en">Car Repair Secrets!</title>
-  </programme>
-  <programme start="20261214131500 +0000" stop="20261214154500 +0000" channel="AMC US">
-    <title>Splash</title>
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="AMC US">
-    <title lang="en">The Aging Brain</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214140500 +0000" channel="AMC US">
-    <title lang="en">The Three Stooges</title>
-  </programme>
-  <programme start="20261214140500 +0000" stop="20261214141500 +0000" channel="AMC US">
-    <title lang="en">The Three Stooges</title>
-  </programme>
-  <programme start="20261214141500 +0000" stop="20261214144500 +0000" channel="AMC US">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="AMC US">
     <title lang="en">The First Christmas: The First Christmas Snow</title>
   </programme>
-  <programme start="20261214144500 +0000" stop="20261214171500 +0000" channel="AMC US">
-    <title lang="en">A Christmas Carol</title>
+  <programme start="20261215110000 +0000" stop="20261215133000 +0000" channel="AMC US">
+    <title>Last Holiday</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214113000 +0000" channel="Azteca Internacional">
-    <title>Mujeres rompiendo el silencio</title>
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="AMC US">
+    <title lang="en">Inogen Portable Oxygen - No More Tanks!</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Azteca Internacional">
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="AMC US">
+    <title lang="en">See Wrinkles and Bags Vanish Instantly With GEN90!!</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="AMC US">
+    <title lang="en">The Aging Brain</title>
+  </programme>
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="AMC US">
+    <title lang="en">Paid Programming</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="AMC US">
+    <title lang="en">Natural Blood Pressure Management</title>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215153000 +0000" channel="AMC US">
+    <title>Four Christmases</title>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="AMC US">
+    <title lang="en">Overwhelmed with IRS Debt? Keys to Resolving Tax Debt</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215140500 +0000" channel="AMC US">
+    <title lang="en">The Three Stooges</title>
+  </programme>
+  <programme start="20261215140500 +0000" stop="20261215141500 +0000" channel="AMC US">
+    <title lang="en">The Three Stooges</title>
+  </programme>
+  <programme start="20261215141500 +0000" stop="20261215164500 +0000" channel="AMC US">
+    <title lang="en">Groundhog Day</title>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="AMC US">
+    <title>The First Christmas: The First Christmas Snow</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Azteca Internacional">
+    <title>Rutas de la vida</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215113000 +0000" channel="Azteca Internacional">
+    <title>Lo que la gente cuenta</title>
+  </programme>
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Azteca Internacional">
     <title>AQC</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Azteca Internacional">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Azteca Internacional">
     <title>Hechos Contigo</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="Azteca Internacional">
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="Azteca Internacional">
     <title>Hechos AM</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="Azteca Internacional">
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="Azteca Internacional">
     <title>Venga la alegría</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Canal Once Int">
-    <title>Hechas en México</title>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Canal Once Int">
+    <title>Paramédicos</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="Canal Once Int">
-    <title>Los otros mexicanos</title>
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Canal Once Int">
+    <title>D Todo</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214121500 +0000" channel="Canal Once Int">
+  <programme start="20261215103000 +0000" stop="20261215121500 +0000" channel="Canal Once Int">
     <title>Diálogos en confianza</title>
   </programme>
-  <programme start="20261214121500 +0000" stop="20261214123000 +0000" channel="Canal Once Int">
+  <programme start="20261215121500 +0000" stop="20261215123000 +0000" channel="Canal Once Int">
     <title>Lo Que Me Prende</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Canal Once Int">
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Canal Once Int">
     <title>Aquí nos tocó vivir</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="Canal Once Int">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Canal Once Int">
     <title>Aprender a envejecer</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Canal Once Int">
-    <title>Crónicas de barrio</title>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Canal Once Int">
+    <title>Maestros</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214140200 +0000" channel="Canal Once Int">
+  <programme start="20261215140000 +0000" stop="20261215140200 +0000" channel="Canal Once Int">
     <title>Himno nacional</title>
   </programme>
-  <programme start="20261214140200 +0000" stop="20261214173000 +0000" channel="Canal Once Int">
+  <programme start="20261215140200 +0000" stop="20261215173000 +0000" channel="Canal Once Int">
     <title>Once Noticias a las seis</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214100000 +0000" channel="QVC US">
-    <title>Last-Call Gift Haul</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="QVC US">
-    <title lang="en">IHKWIP -- Handbags &amp; Accessories</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="QVC US">
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="QVC US">
     <title>Denim And Co.</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="QVC US">
-    <title lang="en">Barefoot Dreams -- California Style</title>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="QVC US">
+    <title lang="en">PM Style With Amy Stran</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="QVC US">
-    <title>Shoe Shopping</title>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="QVC US">
+    <title>American Leather Co.</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="QVC US">
-    <title lang="en">Denim &amp; Co.</title>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="QVC US">
+    <title>Revitalign Full Contact Comfort Footwear</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="QVC US">
-    <title>Just Reduced – Fashion And Accessories</title>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="QVC US">
+    <title lang="en">American Leather Co.</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="QVC US">
-    <title lang="en">Fashion Deals With Leah Williams</title>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="QVC US">
+    <title>Beekman 1802 Beauty</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="QVC US">
-    <title>Denim And Co.</title>
+  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="QVC US">
+    <title lang="en">Wake Up With John -- Gift Edition</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="QVC US">
-    <title>IHKWIP — Handbags And Accessories</title>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="QVC US">
+    <title>American Leather Co.</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214170000 +0000" channel="QVC US">
-    <title lang="en">Denim &amp; Co.</title>
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="QVC US">
+    <title>PM Style With Amy Stran</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="QVC US">
-    <title>Barefoot Dreams — California Style</title>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="QVC US">
+    <title lang="en">Anybody Fashion</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="QVC US">
+    <title lang="en">Jayne's Gift Favorites</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215110000 +0000" stop="20261215112100 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215112100 +0000" stop="20261215113800 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215113800 +0000" stop="20261215115600 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215115600 +0000" stop="20261215121700 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215121700 +0000" stop="20261215123800 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215123800 +0000" stop="20261215130400 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215130400 +0000" stop="20261215133000 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215133000 +0000" stop="20261215135200 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215135200 +0000" stop="20261215140500 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Tastemade US">
-    <title>Barbecue: Smoke Out</title>
+  <programme start="20261215140500 +0000" stop="20261215142500 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Tastemade US">
-    <title lang="en">Andrew Zimmern's Wild Game Kitchen</title>
+  <programme start="20261215142500 +0000" stop="20261215144500 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214085800 +0000" stop="20261214100000 +0000" channel="TNT US">
-    <title>Charmed</title>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="TNT US">
-    <title>Charmed</title>
+  <programme start="20261215144500 +0000" stop="20261215150000 +0000" channel="Tastemade US">
+    <title lang="en">Struggle Meals</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="TNT US">
-    <title>Charmed</title>
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="TNT US">
-    <title>Charmed</title>
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Tastemade US">
+    <title lang="en">Jamie Oliver Cooks Italy</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="TNT US">
-    <title>Charmed</title>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Tastemade US">
+    <title>Barbecue: Life of Fire</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="TNT US">
-    <title>Charmed</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="TNT US">
+  <programme start="20261215085800 +0000" stop="20261215100000 +0000" channel="TNT US">
     <title>Cold Case</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="TV8 CBC">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="TNT US">
+    <title>Charmed</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="TNT US">
+    <title>Charmed</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="TNT US">
+    <title>Charmed</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="TNT US">
+    <title>Charmed</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="TNT US">
+    <title>Charmed</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="TNT US">
+    <title>Cold Case</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="TV8 CBC">
+    <title>The National</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="TV8 CBC">
     <title>Escape to the Country</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="TV8 CBC">
-    <title>Escape to the Country</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="TV8 CBC">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="TV8 CBC">
     <title>CBC Morning Live With David Common</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214120500 +0000" channel="TV8 CBC">
+  <programme start="20261215120000 +0000" stop="20261215120400 +0000" channel="TV8 CBC">
     <title>Mini-Jon and Mini-Maple</title>
   </programme>
-  <programme start="20261214120500 +0000" stop="20261214120800 +0000" channel="TV8 CBC">
+  <programme start="20261215120400 +0000" stop="20261215120700 +0000" channel="TV8 CBC">
     <title>Mini-Jon and Mini-Maple</title>
   </programme>
-  <programme start="20261214120800 +0000" stop="20261214121400 +0000" channel="TV8 CBC">
+  <programme start="20261215120700 +0000" stop="20261215121300 +0000" channel="TV8 CBC">
     <title>Mini-Jon and Mini-Maple</title>
   </programme>
-  <programme start="20261214121400 +0000" stop="20261214122600 +0000" channel="TV8 CBC">
+  <programme start="20261215121300 +0000" stop="20261215122600 +0000" channel="TV8 CBC">
     <title>Kingdom Force</title>
   </programme>
-  <programme start="20261214122600 +0000" stop="20261214123000 +0000" channel="TV8 CBC">
+  <programme start="20261215122600 +0000" stop="20261215123000 +0000" channel="TV8 CBC">
     <title>Super Why's Comic Book Adventures</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214131600 +0000" channel="TV8 CBC">
-    <title>Paw Patrol: Everest And The Big Chill</title>
+  <programme start="20261215123000 +0000" stop="20261215124100 +0000" channel="TV8 CBC">
+    <title>Butterfly Academy</title>
   </programme>
-  <programme start="20261214131600 +0000" stop="20261214133000 +0000" channel="TV8 CBC">
-    <title>Dino Ranch</title>
+  <programme start="20261215124100 +0000" stop="20261215125400 +0000" channel="TV8 CBC">
+    <title>Butterfly Academy</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214134500 +0000" channel="TV8 CBC">
-    <title>Rusty Rivets</title>
-  </programme>
-  <programme start="20261214134500 +0000" stop="20261214140000 +0000" channel="TV8 CBC">
-    <title>Big Blue</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214141200 +0000" channel="TV8 CBC">
-    <title>Dylan's Playtime Adventures</title>
-  </programme>
-  <programme start="20261214141200 +0000" stop="20261214142400 +0000" channel="TV8 CBC">
-    <title>Hop</title>
-  </programme>
-  <programme start="20261214142400 +0000" stop="20261214143100 +0000" channel="TV8 CBC">
-    <title>Maddie + Triggs</title>
-  </programme>
-  <programme start="20261214143100 +0000" stop="20261214143900 +0000" channel="TV8 CBC">
-    <title>Go Togo</title>
-  </programme>
-  <programme start="20261214143900 +0000" stop="20261214145300 +0000" channel="TV8 CBC">
-    <title>Mittens &amp; Pants</title>
-  </programme>
-  <programme start="20261214145300 +0000" stop="20261214150100 +0000" channel="TV8 CBC">
-    <title>Mittens &amp; Pants</title>
-  </programme>
-  <programme start="20261214150100 +0000" stop="20261214151800 +0000" channel="TV8 CBC">
-    <title>The Adventures of Paddington</title>
-  </programme>
-  <programme start="20261214151800 +0000" stop="20261214153000 +0000" channel="TV8 CBC">
+  <programme start="20261215125400 +0000" stop="20261215130800 +0000" channel="TV8 CBC">
     <title>PAW Patrol</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="Canal 8 Multimedios">
-    <title>Un mundo sexual</title>
+  <programme start="20261215130800 +0000" stop="20261215131500 +0000" channel="TV8 CBC">
+    <title>Toopy and Binoo: Fabulous Adventures</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Canal 8 Multimedios">
-    <title>Venciendo la crisis</title>
+  <programme start="20261215131500 +0000" stop="20261215133000 +0000" channel="TV8 CBC">
+    <title>Dino Ranch</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214113000 +0000" channel="Canal 8 Multimedios">
-    <title>A cachete</title>
+  <programme start="20261215133000 +0000" stop="20261215134500 +0000" channel="TV8 CBC">
+    <title>Rusty Rivets</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Canal 8 Multimedios">
-    <title>El Curubito</title>
+  <programme start="20261215134500 +0000" stop="20261215140000 +0000" channel="TV8 CBC">
+    <title>Big Blue</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Canal 8 Multimedios">
-    <title>El Curubito</title>
+  <programme start="20261215140000 +0000" stop="20261215141200 +0000" channel="TV8 CBC">
+    <title>Dylan's Playtime Adventures</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="Canal 8 Multimedios">
-    <title>SNSerio</title>
+  <programme start="20261215141200 +0000" stop="20261215142400 +0000" channel="TV8 CBC">
+    <title>Hop</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Canal 8 Multimedios">
-    <title>Mundo Bésame</title>
+  <programme start="20261215142400 +0000" stop="20261215143200 +0000" channel="TV8 CBC">
+    <title>Tralala</title>
   </programme>
-  <programme start="20261214053000 +0000" stop="20261214095400 +0000" channel="Canal 10 SV">
+  <programme start="20261215143200 +0000" stop="20261215143900 +0000" channel="TV8 CBC">
+    <title>Go Togo</title>
+  </programme>
+  <programme start="20261215143900 +0000" stop="20261215145200 +0000" channel="TV8 CBC">
+    <title>Mighty Express</title>
+  </programme>
+  <programme start="20261215145200 +0000" stop="20261215145600 +0000" channel="TV8 CBC">
+    <title>Mighty Express</title>
+  </programme>
+  <programme start="20261215145600 +0000" stop="20261215150300 +0000" channel="TV8 CBC">
+    <title>Mittens &amp; Pants</title>
+  </programme>
+  <programme start="20261215150300 +0000" stop="20261215151800 +0000" channel="TV8 CBC">
+    <title>The Adventures of Paddington</title>
+  </programme>
+  <programme start="20261215151800 +0000" stop="20261215153000 +0000" channel="TV8 CBC">
+    <title>PAW Patrol</title>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215154500 +0000" channel="TV8 CBC">
+    <title>Molly of Denali</title>
+  </programme>
+  <programme start="20261215070000 +0000" stop="20261215095400 +0000" channel="Canal 10 SV">
     <title>Cierre</title>
   </programme>
-  <programme start="20261214095400 +0000" stop="20261214100000 +0000" channel="Canal 10 SV">
+  <programme start="20261215095400 +0000" stop="20261215100000 +0000" channel="Canal 10 SV">
     <title>Patrón - Música</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Canal 10 SV">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Canal 10 SV">
     <title>Noticiero El Salvador</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Canal 10 SV">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Canal 10 SV">
     <title>Entrevista AM</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Canal 10 SV">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Canal 10 SV">
     <title>Noticiero El Salvador</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Canal 10 SV">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Canal 10 SV">
     <title>Turismo interoceánico</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214142000 +0000" channel="Canal 10 SV">
-    <title>Colección Árbol de Vida</title>
+  <programme start="20261215140000 +0000" stop="20261215142000 +0000" channel="Canal 10 SV">
+    <title>La casa de Lula</title>
   </programme>
-  <programme start="20261214142000 +0000" stop="20261214142500 +0000" channel="Canal 10 SV">
+  <programme start="20261215142000 +0000" stop="20261215142500 +0000" channel="Canal 10 SV">
     <title>Lolalá vamos a cantar</title>
   </programme>
-  <programme start="20261214142500 +0000" stop="20261214143500 +0000" channel="Canal 10 SV">
+  <programme start="20261215142500 +0000" stop="20261215143500 +0000" channel="Canal 10 SV">
+    <title>Colección Árbol de Vida</title>
+  </programme>
+  <programme start="20261215143500 +0000" stop="20261215145000 +0000" channel="Canal 10 SV">
     <title>Anselmo quiere saber</title>
   </programme>
-  <programme start="20261214143500 +0000" stop="20261214145000 +0000" channel="Canal 10 SV">
-    <title>Creativerso Music</title>
-  </programme>
-  <programme start="20261214145000 +0000" stop="20261214150000 +0000" channel="Canal 10 SV">
+  <programme start="20261215145000 +0000" stop="20261215150000 +0000" channel="Canal 10 SV">
     <title>Emoticones</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214151000 +0000" channel="Canal 10 SV">
-    <title>Gabo y Pao</title>
+  <programme start="20261215150000 +0000" stop="20261215151000 +0000" channel="Canal 10 SV">
+    <title>El diario de Chiyo</title>
   </programme>
-  <programme start="20261214151000 +0000" stop="20261214152000 +0000" channel="Canal 10 SV">
+  <programme start="20261215151000 +0000" stop="20261215152000 +0000" channel="Canal 10 SV">
     <title>Timmy y sus amigos</title>
   </programme>
-  <programme start="20261214152000 +0000" stop="20261214153000 +0000" channel="Canal 10 SV">
+  <programme start="20261215152000 +0000" stop="20261215153000 +0000" channel="Canal 10 SV">
     <title>Colórico</title>
   </programme>
-  <programme start="20261214060000 +0000" stop="20261214113000 +0000" channel="Canal 12 RSM">
+  <programme start="20261215153000 +0000" stop="20261215154000 +0000" channel="Canal 10 SV">
+    <title>El mundo de las matemáticas</title>
+  </programme>
+  <programme start="20261215060000 +0000" stop="20261215113000 +0000" channel="Canal 12 RSM">
     <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214143000 +0000" channel="Canal 12 RSM">
+  <programme start="20261215113000 +0000" stop="20261215143000 +0000" channel="Canal 12 RSM">
     <title>Noticiero Hechos A. M.</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214190000 +0000" channel="Canal 12 RSM">
+  <programme start="20261215143000 +0000" stop="20261215190000 +0000" channel="Canal 12 RSM">
     <title>Hola El Salvador</title>
   </programme>
-  <programme start="20261214030000 +0000" stop="20261214113000 +0000" channel="Canal 19 Megavision">
+  <programme start="20261215020000 +0000" stop="20261215113000 +0000" channel="Canal 19 Megavision">
     <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214130000 +0000" channel="Canal 19 Megavision">
+  <programme start="20261215113000 +0000" stop="20261215130000 +0000" channel="Canal 19 Megavision">
     <title>Telenoticias Megavisión - Edición AM</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Canal 19 Megavision">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Canal 19 Megavision">
     <title>Diálogo</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Canal 19 Megavision">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Canal 19 Megavision">
     <title>Buenos días El Salvador</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Canal 19 Megavision">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Canal 19 Megavision">
     <title>Veneno rosa</title>
   </programme>
-  <programme start="20261214070000 +0000" stop="20261214112500 +0000" channel="Canal 2 TCS">
+  <programme start="20261215070000 +0000" stop="20261215112500 +0000" channel="Canal 2 TCS">
     <title>Cierre de transmisión</title>
   </programme>
-  <programme start="20261214112500 +0000" stop="20261214113000 +0000" channel="Canal 2 TCS">
+  <programme start="20261215112500 +0000" stop="20261215113000 +0000" channel="Canal 2 TCS">
     <title>El minuto de María</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214130000 +0000" channel="Canal 2 TCS">
+  <programme start="20261215113000 +0000" stop="20261215130000 +0000" channel="Canal 2 TCS">
     <title>TCS Noticias</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Canal 2 TCS">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Canal 2 TCS">
     <title>Frente a frente</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214170000 +0000" channel="Canal 2 TCS">
+  <programme start="20261215140000 +0000" stop="20261215170000 +0000" channel="Canal 2 TCS">
     <title>Viva la mañana</title>
   </programme>
-  <programme start="20261214060000 +0000" stop="20261214113000 +0000" channel="Canal 21 Megavision">
+  <programme start="20261215060000 +0000" stop="20261215113000 +0000" channel="Canal 21 Megavision">
     <title>Cierre</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214130000 +0000" channel="Canal 21 Megavision">
+  <programme start="20261215113000 +0000" stop="20261215130000 +0000" channel="Canal 21 Megavision">
     <title>Telenoticias Megavisión - Edición AM</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Canal 21 Megavision">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Canal 21 Megavision">
     <title>Diálogo</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214140500 +0000" channel="Canal 21 Megavision">
+  <programme start="20261215140000 +0000" stop="20261215140500 +0000" channel="Canal 21 Megavision">
     <title>Noticias Megavisión</title>
   </programme>
-  <programme start="20261214140500 +0000" stop="20261214150000 +0000" channel="Canal 21 Megavision">
+  <programme start="20261215140500 +0000" stop="20261215150000 +0000" channel="Canal 21 Megavision">
     <title>Arriba mi gente</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214150500 +0000" channel="Canal 21 Megavision">
+  <programme start="20261215150000 +0000" stop="20261215150500 +0000" channel="Canal 21 Megavision">
     <title>Noticias Megavisión</title>
   </programme>
-  <programme start="20261214150500 +0000" stop="20261214170000 +0000" channel="Canal 21 Megavision">
+  <programme start="20261215150500 +0000" stop="20261215170000 +0000" channel="Canal 21 Megavision">
     <title>Arriba mi gente</title>
   </programme>
-  <programme start="20261214073000 +0000" stop="20261214112500 +0000" channel="Canal 4 TCS">
+  <programme start="20261215073000 +0000" stop="20261215112500 +0000" channel="Canal 4 TCS">
     <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261214112500 +0000" stop="20261214113000 +0000" channel="Canal 4 TCS">
+  <programme start="20261215112500 +0000" stop="20261215113000 +0000" channel="Canal 4 TCS">
     <title>El minuto de María</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214130000 +0000" channel="Canal 4 TCS">
+  <programme start="20261215113000 +0000" stop="20261215130000 +0000" channel="Canal 4 TCS">
     <title>TCS Noticias</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Canal 4 TCS">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Canal 4 TCS">
     <title>Frente a frente</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214170000 +0000" channel="Canal 4 TCS">
+  <programme start="20261215140000 +0000" stop="20261215170000 +0000" channel="Canal 4 TCS">
     <title>Viva la mañana</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214112500 +0000" channel="Canal 6 TCS">
-    <title>Cierre de transmisión</title>
+  <programme start="20261215070000 +0000" stop="20261215112500 +0000" channel="Canal 6 TCS">
+    <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261214112500 +0000" stop="20261214113000 +0000" channel="Canal 6 TCS">
+  <programme start="20261215112500 +0000" stop="20261215113000 +0000" channel="Canal 6 TCS">
     <title>El minuto de María</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214150000 +0000" channel="Canal 6 TCS">
+  <programme start="20261215113000 +0000" stop="20261215150000 +0000" channel="Canal 6 TCS">
     <title>TCS Noticias</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Canal 6 TCS">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Canal 6 TCS">
     <title>María Mercedes</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214105500 +0000" channel="TV Azteca Guate">
-    <title>Que chilero</title>
-  </programme>
-  <programme start="20261214105500 +0000" stop="20261214110000 +0000" channel="TV Azteca Guate">
-    <title>Himno Nacional</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="TV Azteca Guate">
-    <title>Casa de Dios</title>
-  </programme>
-  <programme start="20261214113000 +0000" stop="20261214114500 +0000" channel="TV Azteca Guate">
-    <title>AH Música</title>
-  </programme>
-  <programme start="20261214114500 +0000" stop="20261214140000 +0000" channel="TV Azteca Guate">
-    <title>Hechos AM</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214170000 +0000" channel="TV Azteca Guate">
+  <programme start="20261215060000 +0000" stop="20261215100000 +0000" channel="TV Azteca Guate">
     <title>Café AM</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214115500 +0000" channel="Canal 11 HN">
+  <programme start="20261215100000 +0000" stop="20261215105500 +0000" channel="TV Azteca Guate">
+    <title>Hechos</title>
+  </programme>
+  <programme start="20261215105500 +0000" stop="20261215110000 +0000" channel="TV Azteca Guate">
+    <title>Himno Nacional</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="TV Azteca Guate">
+    <title>Casa de Dios</title>
+  </programme>
+  <programme start="20261215113000 +0000" stop="20261215114500 +0000" channel="TV Azteca Guate">
+    <title>AH Música</title>
+  </programme>
+  <programme start="20261215114500 +0000" stop="20261215140000 +0000" channel="TV Azteca Guate">
+    <title>Hechos AM</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215170000 +0000" channel="TV Azteca Guate">
+    <title>Café AM</title>
+  </programme>
+  <programme start="20261215073000 +0000" stop="20261215115500 +0000" channel="Canal 11 HN">
     <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261214115500 +0000" stop="20261214130000 +0000" channel="Canal 11 HN">
+  <programme start="20261215115500 +0000" stop="20261215130000 +0000" channel="Canal 11 HN">
     <title>Once noticias - Primera hora</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="Canal 11 HN">
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="Canal 11 HN">
     <title>La entrevista</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="Canal 11 HN">
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="Canal 11 HN">
     <title>Hoy es tu día</title>
   </programme>
-  <programme start="20261214082000 +0000" stop="20261214095000 +0000" channel="Canal 5 El Lider">
+  <programme start="20261215093000 +0000" stop="20261215102000 +0000" channel="Canal 5 El Lider">
     <title>La rosa de Guadalupe</title>
   </programme>
-  <programme start="20261214095000 +0000" stop="20261214104500 +0000" channel="Canal 5 El Lider">
-    <title>El cinco de noche</title>
+  <programme start="20261215102000 +0000" stop="20261215114000 +0000" channel="Canal 5 El Lider">
+    <title>Noticiero TN5 Estelar</title>
   </programme>
-  <programme start="20261214104500 +0000" stop="20261214114000 +0000" channel="Canal 5 El Lider">
-    <title>TN5 Dominical</title>
-  </programme>
-  <programme start="20261214114000 +0000" stop="20261214130000 +0000" channel="Canal 5 El Lider">
+  <programme start="20261215114000 +0000" stop="20261215130000 +0000" channel="Canal 5 El Lider">
     <title>TN5 Matutino</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="Canal 5 El Lider">
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="Canal 5 El Lider">
     <title>Frente a frente</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="Canal 5 El Lider">
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="Canal 5 El Lider">
     <title>Las mañanas del Cinco</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="HCH HN">
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="HCH HN">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="HCH HN">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="HCH HN">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="HCH HN">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="HCH HN">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="HCH HN">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="HCH HN">
     <title>HCH Hable como habla</title>
   </programme>
-  <programme start="20261214070000 +0000" stop="20261214120000 +0000" channel="VTV HN">
-    <title>Cine</title>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="VTV HN">
+    <title>Los misterios de Laura</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="VTV HN">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="VTV HN">
+    <title>Highlander: el inmortal</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="VTV HN">
     <title>Amanecer</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="VTV HN">
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="VTV HN">
     <title>Hola Honduras</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="VTV HN">
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="VTV HN">
     <title>Café caliente</title>
   </programme>
-  <programme start="20261214083500 +0000" stop="20261214093000 +0000" channel="TVJ JM">
-    <title>Daytime Live</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="TVJ JM">
+  <programme start="20261215090500 +0000" stop="20261215100000 +0000" channel="TVJ JM">
     <title>Prime Time News</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214100300 +0000" channel="TVJ JM">
+  <programme start="20261215100000 +0000" stop="20261215100300 +0000" channel="TVJ JM">
     <title>National Anthem</title>
   </programme>
-  <programme start="20261214100300 +0000" stop="20261214103000 +0000" channel="TVJ JM">
+  <programme start="20261215100300 +0000" stop="20261215103000 +0000" channel="TVJ JM">
+    <title>Universal Church for the Kingdom of God</title>
+  </programme>
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="TVJ JM">
     <title>GENERATIONS LEGACY</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="TVJ JM">
-    <title>WELL FIT</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214125400 +0000" channel="TVJ JM">
+  <programme start="20261215110000 +0000" stop="20261215125400 +0000" channel="TVJ JM">
     <title>SMILE JAMAICA</title>
   </programme>
-  <programme start="20261214125400 +0000" stop="20261214130000 +0000" channel="TVJ JM">
+  <programme start="20261215125400 +0000" stop="20261215130000 +0000" channel="TVJ JM">
     <title>GATW</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="TVJ JM">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="TVJ JM">
     <title>JUNIOR SCQ</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214133500 +0000" channel="TVJ JM">
+  <programme start="20261215133000 +0000" stop="20261215133500 +0000" channel="TVJ JM">
     <title>Lotto Draw</title>
   </programme>
-  <programme start="20261214133500 +0000" stop="20261214140500 +0000" channel="TVJ JM">
-    <title>WELL FIT</title>
-  </programme>
-  <programme start="20261214140500 +0000" stop="20261214143200 +0000" channel="TVJ JM">
+  <programme start="20261215133500 +0000" stop="20261215140500 +0000" channel="TVJ JM">
     <title>Documentary</title>
   </programme>
-  <programme start="20261214143200 +0000" stop="20261214150100 +0000" channel="TVJ JM">
+  <programme start="20261215140500 +0000" stop="20261215143300 +0000" channel="TVJ JM">
+    <title>Hill an' Gully Ride</title>
+  </programme>
+  <programme start="20261215143300 +0000" stop="20261215150500 +0000" channel="TVJ JM">
+    <title>Profile</title>
+  </programme>
+  <programme start="20261215150500 +0000" stop="20261215153000 +0000" channel="TVJ JM">
     <title>Documentary</title>
   </programme>
-  <programme start="20261214150100 +0000" stop="20261214153000 +0000" channel="TVJ JM">
-    <title>RJRGLEANER SPORTSMAN</title>
+  <programme start="20261215153000 +0000" stop="20261215153500 +0000" channel="TVJ JM">
+    <title>Lotto Draw</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214130000 +0000" channel="TVN PA">
+  <programme start="20261215090000 +0000" stop="20261215130000 +0000" channel="TVN PA">
     <title>TVN 2</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214170000 +0000" channel="TVN PA">
+  <programme start="20261215130000 +0000" stop="20261215170000 +0000" channel="TVN PA">
     <title>TVN 2</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="Cubavision Internacional">
-    <title>Palmas y cañas</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Cubavision Internacional">
-    <title>Fuera de rosca</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214130000 +0000" channel="Cubavision Internacional">
-    <title>Revista Buenos Días</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Cubavision Internacional">
-    <title>Palmas y cañas</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214141500 +0000" channel="Cubavision Internacional">
-    <title>Noticias.cu</title>
-  </programme>
-  <programme start="20261214141500 +0000" stop="20261214143000 +0000" channel="Cubavision Internacional">
-    <title>Cubavisión Deportes</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Cubavision Internacional">
-    <title>Entre manos</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Cubavision Internacional">
-    <title>Documentales (Cubavisión)</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214095700 +0000" channel="Cubavision">
-    <title>Noticiero del mediodía</title>
-  </programme>
-  <programme start="20261214095700 +0000" stop="20261214100000 +0000" channel="Cubavision">
-    <title>En la tarde su cartelera</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214104500 +0000" channel="Cubavision">
-    <title>Entre aguas</title>
-  </programme>
-  <programme start="20261214104500 +0000" stop="20261214113000 +0000" channel="Cubavision">
-    <title>Manía de ti</title>
-  </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Cubavision">
-    <title>Lo bueno no pasa</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214121500 +0000" channel="Cubavision">
-    <title>Noticiero ANSOC</title>
-  </programme>
-  <programme start="20261214121500 +0000" stop="20261214124500 +0000" channel="Cubavision">
-    <title>Tin Marin</title>
-  </programme>
-  <programme start="20261214124500 +0000" stop="20261214130000 +0000" channel="Cubavision">
-    <title>The Furchester Hotel</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214131500 +0000" channel="Cubavision">
-    <title>Asombroso</title>
-  </programme>
-  <programme start="20261214131500 +0000" stop="20261214134500 +0000" channel="Cubavision">
-    <title>Otaku sempai</title>
-  </programme>
-  <programme start="20261214134500 +0000" stop="20261214135700 +0000" channel="Cubavision">
-    <title>Hazlo fácil</title>
-  </programme>
-  <programme start="20261214135700 +0000" stop="20261214140000 +0000" channel="Cubavision">
-    <title>Este día</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Cubavision">
-    <title>Como tú</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Cubavision">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Cubavision Internacional">
     <title>Noticiero cultural</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214164200 +0000" channel="Cubavision">
+  <programme start="20261215103000 +0000" stop="20261215130000 +0000" channel="Cubavision Internacional">
+    <title>Revista Buenos Días</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Cubavision Internacional">
+    <title>Llegó la música cubana</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215141500 +0000" channel="Cubavision Internacional">
+    <title>Noticias.cu</title>
+  </programme>
+  <programme start="20261215141500 +0000" stop="20261215143000 +0000" channel="Cubavision Internacional">
+    <title>Cubavisión Deportes</title>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215144500 +0000" channel="Cubavision Internacional">
+    <title>Opus arte</title>
+  </programme>
+  <programme start="20261215144500 +0000" stop="20261215150000 +0000" channel="Cubavision Internacional">
+    <title>Verde Habana</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Cubavision Internacional">
     <title>Mesa redonda</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="America TV AR">
+  <programme start="20261215090000 +0000" stop="20261215095700 +0000" channel="Cubavision">
+    <title>Noticiero del mediodía</title>
+  </programme>
+  <programme start="20261215095700 +0000" stop="20261215100000 +0000" channel="Cubavision">
+    <title>En la tarde su cartelera</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215104500 +0000" channel="Cubavision">
+    <title>Salir de noche</title>
+  </programme>
+  <programme start="20261215104500 +0000" stop="20261215110000 +0000" channel="Cubavision">
+    <title>Cuando una mujer</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215114500 +0000" channel="Cubavision">
+    <title>El rostro de los días</title>
+  </programme>
+  <programme start="20261215114500 +0000" stop="20261215120000 +0000" channel="Cubavision">
+    <title>Tomo I</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215121500 +0000" channel="Cubavision">
+    <title>Noticiero ANSOC</title>
+  </programme>
+  <programme start="20261215121500 +0000" stop="20261215124500 +0000" channel="Cubavision">
+    <title>Tin Marin</title>
+  </programme>
+  <programme start="20261215124500 +0000" stop="20261215130000 +0000" channel="Cubavision">
+    <title>El chiribitil</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215131500 +0000" channel="Cubavision">
+    <title>El mundo de Craig</title>
+  </programme>
+  <programme start="20261215131500 +0000" stop="20261215134500 +0000" channel="Cubavision">
+    <title>Cuentos de siempre</title>
+  </programme>
+  <programme start="20261215134500 +0000" stop="20261215135700 +0000" channel="Cubavision">
+    <title>Lista tope</title>
+  </programme>
+  <programme start="20261215135700 +0000" stop="20261215143000 +0000" channel="Cubavision">
+    <title>Este día</title>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Cubavision">
+    <title>Noticiero cultural</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215164200 +0000" channel="Cubavision">
+    <title>Mesa redonda</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="America TV AR">
     <title>Arriba América</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="America TV AR">
+  <programme start="20261215110000 +0000" stop="20261215130000 +0000" channel="America TV AR">
     <title>Desayuno americano</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="America TV AR">
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="America TV AR">
     <title>La mañana de Lape</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="America TV AR">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="America TV AR">
     <title>Lape club social informativo</title>
   </programme>
-  <programme start="20261214040000 +0000" stop="20261214093000 +0000" channel="eltrece AR">
-    <title>Fuera del aire</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="eltrece AR">
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="eltrece AR">
     <title>Tiempo del tiempo</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214120000 +0000" channel="eltrece AR">
+  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="eltrece AR">
     <title>Arriba argentinos</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214133000 +0000" channel="eltrece AR">
+  <programme start="20261215120000 +0000" stop="20261215133000 +0000" channel="eltrece AR">
     <title>La mañana con Moria</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214153000 +0000" channel="eltrece AR">
+  <programme start="20261215133000 +0000" stop="20261215153000 +0000" channel="eltrece AR">
     <title>Puro show</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="Net TV AR">
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="eltrece AR">
+    <title>El Zorro</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="Net TV AR">
     <title>El señor de los cielos</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Net TV AR">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Net TV AR">
     <title>RePerfilAr</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="Net TV AR">
+  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="Net TV AR">
     <title>A pura mañana</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214160000 +0000" channel="Net TV AR">
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="Net TV AR">
     <title>Locas lindas</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214094500 +0000" channel="Telefe AR">
+  <programme start="20261215090000 +0000" stop="20261215094500 +0000" channel="Telefe AR">
     <title>Disney Junior</title>
   </programme>
-  <programme start="20261214094500 +0000" stop="20261214100000 +0000" channel="Telefe AR">
+  <programme start="20261215094500 +0000" stop="20261215100000 +0000" channel="Telefe AR">
     <title>TT</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214123000 +0000" channel="Telefe AR">
+  <programme start="20261215100000 +0000" stop="20261215123000 +0000" channel="Telefe AR">
     <title>Buen Telefe</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214144500 +0000" channel="Telefe AR">
+  <programme start="20261215123000 +0000" stop="20261215144500 +0000" channel="Telefe AR">
     <title>A la Barbarossa</title>
   </programme>
-  <programme start="20261214144500 +0000" stop="20261214160000 +0000" channel="Telefe AR">
+  <programme start="20261215144500 +0000" stop="20261215160000 +0000" channel="Telefe AR">
     <title>Ariel en su salsa</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="Telemax AR">
-    <title>Datos curiosos</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Telemax AR">
-    <title>Vida de campo</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="Telemax AR">
-    <title>Info federal</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="Telemax AR">
-    <title>Entre mate y mate</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Telemax AR">
-    <title>Tiempo de pesca</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214130000 +0000" channel="Todo Noticias AR">
+  <programme start="20261215090000 +0000" stop="20261215130000 +0000" channel="Todo Noticias AR">
     <title>TN de 6 a 10</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214160000 +0000" channel="Todo Noticias AR">
+  <programme start="20261215130000 +0000" stop="20261215160000 +0000" channel="Todo Noticias AR">
     <title>TN de 10 A 13</title>
   </programme>
-  <programme start="20261214040000 +0000" stop="20261214094500 +0000" channel="TVP AR">
+  <programme start="20261215033000 +0000" stop="20261215094500 +0000" channel="TVP AR">
     <title>Fuera del aire</title>
   </programme>
-  <programme start="20261214094500 +0000" stop="20261214100000 +0000" channel="TVP AR">
+  <programme start="20261215094500 +0000" stop="20261215100000 +0000" channel="TVP AR">
     <title>Aire de campo</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="TVP AR">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="TVP AR">
     <title>Canal Siete Noticias</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="TVP AR">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="TVP AR">
     <title>Aire nacional</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="TVP AR">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="TVP AR">
     <title>ADN, buena salud</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="TVP AR">
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="TVP AR">
     <title>Las mañanas con Andino</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214163000 +0000" channel="TVP AR">
+  <programme start="20261215150000 +0000" stop="20261215163000 +0000" channel="TVP AR">
     <title>Canal Siete Noticias</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Bolivia TV">
-    <title>Cerebrópolis</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Bolivia TV">
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Bolivia TV">
     <title>Nico</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Bolivia TV">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Bolivia TV">
     <title>Ecos - Hits del ayer</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Bolivia TV">
-    <title>Mundo patitas</title>
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Bolivia TV">
+    <title>Poder natural</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214140000 +0000" channel="Bolivia TV">
+  <programme start="20261215110000 +0000" stop="20261215140000 +0000" channel="Bolivia TV">
     <title>Agenda BTV</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Bolivia TV">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Bolivia TV">
     <title>Como en casa</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214151500 +0000" channel="Bolivia TV">
+  <programme start="20261215150000 +0000" stop="20261215151500 +0000" channel="Bolivia TV">
     <title>Noticia de la hora</title>
   </programme>
-  <programme start="20261214151500 +0000" stop="20261214155000 +0000" channel="Bolivia TV">
+  <programme start="20261215151500 +0000" stop="20261215155000 +0000" channel="Bolivia TV">
     <title>Como en casa</title>
   </programme>
-  <programme start="20261214083000 +0000" stop="20261214093000 +0000" channel="Bolivision">
-    <title>Tierra de lobos</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214110000 +0000" channel="Bolivision">
+  <programme start="20261215093000 +0000" stop="20261215110000 +0000" channel="Bolivision">
     <title>Espacio pagado</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214140000 +0000" channel="Bolivision">
+  <programme start="20261215110000 +0000" stop="20261215140000 +0000" channel="Bolivision">
     <title>Al día tu día</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214155000 +0000" channel="Bolivision">
+  <programme start="20261215140000 +0000" stop="20261215155000 +0000" channel="Bolivision">
     <title>El reto del sabor</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214095700 +0000" channel="Red Uno BO">
-    <title>Valentina, mi amor especial</title>
+  <programme start="20261215090000 +0000" stop="20261215095700 +0000" channel="Red Uno BO">
+    <title>La gran batalla</title>
   </programme>
-  <programme start="20261214095700 +0000" stop="20261214110000 +0000" channel="Red Uno BO">
+  <programme start="20261215095700 +0000" stop="20261215110000 +0000" channel="Red Uno BO">
     <title>Problemas y soluciones</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214142500 +0000" channel="Red Uno BO">
+  <programme start="20261215110000 +0000" stop="20261215142500 +0000" channel="Red Uno BO">
     <title>El mañanero</title>
   </programme>
-  <programme start="20261214142500 +0000" stop="20261214143000 +0000" channel="Red Uno BO">
-    <title>El payaso Plim Plim: un héroe del corazón</title>
+  <programme start="20261215142500 +0000" stop="20261215143000 +0000" channel="Red Uno BO">
+    <title>Plim Plim, un héroe del corazón</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214170000 +0000" channel="Red Uno BO">
+  <programme start="20261215143000 +0000" stop="20261215170000 +0000" channel="Red Uno BO">
     <title>Sabores bolivianos</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="Band BR">
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="Band BR">
     <title>Bandnews Hoje</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Band BR">
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Band BR">
     <title>AgroBand</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Band BR">
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Band BR">
     <title>BandSports News</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="Band BR">
+  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="Band BR">
     <title>Bora Brasil</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Band BR">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Band BR">
     <title>Jogo Aberto</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Band BR">
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Band BR">
     <title>Boa Tarde DF</title>
   </programme>
-  <programme start="20261214023500 +0000" stop="20261215023500 +0000" channel="TV Globo BR">
-    <title>Fé em Cena</title>
+  <programme start="20261215153000 +0000" stop="20261215163000 +0000" channel="Band BR">
+    <title>Os Donos da Bola</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214113000 +0000" channel="Rede TV Parana">
+  <programme start="20261215090000 +0000" stop="20261215113000 +0000" channel="TV Globo BR">
+    <title>Bom Dia Praça</title>
+  </programme>
+  <programme start="20261215113000 +0000" stop="20261215123000 +0000" channel="TV Globo BR">
+    <title>Bom Dia Brasil</title>
+  </programme>
+  <programme start="20261215123000 +0000" stop="20261215133500 +0000" channel="TV Globo BR">
+    <title>Encontro com Patrícia Poeta</title>
+  </programme>
+  <programme start="20261215133500 +0000" stop="20261215144500 +0000" channel="TV Globo BR">
+    <title>Mais Você</title>
+  </programme>
+  <programme start="20261215144500 +0000" stop="20261215160000 +0000" channel="TV Globo BR">
+    <title>Praça TV - 1ª Edição</title>
+  </programme>
+  <programme start="20261215080000 +0000" stop="20261215113000 +0000" channel="Rede TV Parana">
     <title>Igreja Internacional da Graça de Deus</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214123000 +0000" channel="Rede TV Parana">
+  <programme start="20261215113000 +0000" stop="20261215123000 +0000" channel="Rede TV Parana">
     <title>Igreja Universal do Reino de Deus</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Rede TV Parana">
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Rede TV Parana">
     <title>RedeTV! Notícias - 1ª Edição</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="Rede TV Parana">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Rede TV Parana">
     <title>RedeTV! Notícias - 1ª Edição</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214150000 +0000" channel="Rede TV Parana">
+  <programme start="20261215133000 +0000" stop="20261215150000 +0000" channel="Rede TV Parana">
     <title>Fica com a Gente</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Rede TV Parana">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Rede TV Parana">
     <title>Bola na Rede</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214113000 +0000" channel="SBT BR">
+  <programme start="20261215090000 +0000" stop="20261215113000 +0000" channel="SBT BR">
     <title>Se Liga Brasil</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214154500 +0000" channel="SBT BR">
+  <programme start="20261215113000 +0000" stop="20261215154500 +0000" channel="SBT BR">
     <title>Primeiro Impacto</title>
   </programme>
-  <programme start="20261214023000 +0000" stop="20261215023000 +0000" channel="Canal 13 CL">
-    <title>Copa Culinaria</title>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Canal 13 CL">
+    <title>Recomiendo Chile</title>
   </programme>
-  <programme start="20261214014000 +0000" stop="20261215014000 +0000" channel="Chilevision">
-    <title>Fiebre de canto</title>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Canal 13 CL">
+    <title>Al sur del mundo</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="CHV Noticias">
-    <title>Primera página</title>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Canal 13 CL">
+    <title>El crucero</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214110000 +0000" channel="CHV Noticias">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Canal 13 CL">
+    <title>Carlo cocina</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Canal 13 CL">
+    <title>Recomiendo Chile</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Canal 13 CL">
+    <title>Lugares que hablan</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Canal 13 CL">
+    <title>Cambio de vida</title>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215163000 +0000" channel="Canal 13 CL">
+    <title>La mejor marraqueta de Chile</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="Chilevision">
+    <title>Contigo CHV Noticias A.M.</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215160000 +0000" channel="Chilevision">
+    <title>Contigo en la mañana</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215110000 +0000" channel="CHV Noticias">
     <title>CHV Noticias A.M.</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214123000 +0000" channel="CHV Noticias">
+  <programme start="20261215110000 +0000" stop="20261215123000 +0000" channel="CHV Noticias">
     <title>CHV Noticias en la mañana</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214160000 +0000" channel="CHV Noticias">
+  <programme start="20261215123000 +0000" stop="20261215160000 +0000" channel="CHV Noticias">
     <title>CHV Noticias A.M.</title>
   </programme>
-  <programme start="20261214013000 +0000" stop="20261215013000 +0000" channel="Mega CL">
-    <title>¿Volverías con tu ex? 2</title>
+  <programme start="20261215084500 +0000" stop="20261215110000 +0000" channel="Mega CL">
+    <title>Meganoticias amanece</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214105000 +0000" channel="T13 CL">
+  <programme start="20261215110000 +0000" stop="20261215160000 +0000" channel="Mega CL">
+    <title>Mucho gusto</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215105000 +0000" channel="T13 CL">
     <title>Teletrece A.M.</title>
   </programme>
-  <programme start="20261214105000 +0000" stop="20261214110000 +0000" channel="T13 CL">
+  <programme start="20261215105000 +0000" stop="20261215110000 +0000" channel="T13 CL">
     <title>Conversaciones T13</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="T13 CL">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="T13 CL">
     <title>La mañana en vivo</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="T13 CL">
+  <programme start="20261215120000 +0000" stop="20261215143000 +0000" channel="T13 CL">
     <title>Vivo AM</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="T13 CL">
-    <title>Semana Política</title>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="T13 CL">
+    <title>Raya para la suma</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="T13 CL">
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="T13 CL">
     <title>Hablemos a las 12</title>
   </programme>
-  <programme start="20261214014000 +0000" stop="20261215014000 +0000" channel="TVN CL">
-    <title>Masterchef Chile</title>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="T13 CL">
+    <title>Entretiempo</title>
   </programme>
-  <programme start="20261214023000 +0000" stop="20261215023000 +0000" channel="Canal Capital CO">
-    <title>El collar rojo</title>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="TVN CL">
+    <title>24 Horas - Tu mañana</title>
   </programme>
-  <programme start="20261214091500 +0000" stop="20261214094500 +0000" channel="Caracol TV">
-    <title>También caerás</title>
+  <programme start="20261215110000 +0000" stop="20261215140000 +0000" channel="TVN CL">
+    <title>Buenos días a todos</title>
   </programme>
-  <programme start="20261214094500 +0000" stop="20261214100000 +0000" channel="Caracol TV">
-    <title>Televentas</title>
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="TVN CL">
+    <title>El mediodía</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214101500 +0000" channel="Caracol TV">
-    <title>La finca de hoy</title>
-  </programme>
-  <programme start="20261214101500 +0000" stop="20261214103000 +0000" channel="Caracol TV">
-    <title>Día a día I</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214140000 +0000" channel="Caracol TV">
-    <title>Noticias Caracol</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214163000 +0000" channel="Caracol TV">
-    <title>Día a día I</title>
-  </programme>
-  <programme start="20261214083000 +0000" stop="20261214093000 +0000" channel="Citytv CO">
-    <title>Fuera del aire</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="Citytv CO">
-    <title>Citynoticias de las 8</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214143000 +0000" channel="Citytv CO">
-    <title>Arriba Bogotá</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214163000 +0000" channel="Citytv CO">
-    <title>¿Quién tiene la razón?</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="NTN24 CO">
-    <title>Exclusivas NTN24</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="NTN24 CO">
-    <title>Lo mejor de La noche</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="NTN24 CO">
-    <title>El informativo</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="NTN24 CO">
-    <title>Razón de Estado</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="NTN24 CO">
-    <title>Mesa de periodistas con Yoelí Ramírez</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="NTN24 CO">
-    <title>Exclusivas NTN24</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="NTN24 CO">
-    <title>¿Cómo están?</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="NTN24 CO">
-    <title>El punto clave de la noticia</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="NTN24 CO">
-    <title>La mañana</title>
-  </programme>
-  <programme start="20261214085000 +0000" stop="20261214100000 +0000" channel="RCN CO">
-    <title>SIGN OFF</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="RCN CO">
-    <title>Noticiero de alerta</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="RCN CO">
-    <title>Noticias RCN</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214143000 +0000" channel="RCN CO">
-    <title>Mañana express</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214173000 +0000" channel="RCN CO">
-    <title>Buen día, Colombia</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Senal Colombia">
-    <title>Insumisas</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Senal Colombia">
-    <title>Formadores</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Senal Colombia">
-    <title>Ciudadanos inteligentes</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214110500 +0000" channel="Senal Colombia">
-    <title>Avance informativo</title>
-  </programme>
-  <programme start="20261214110500 +0000" stop="20261214114500 +0000" channel="Senal Colombia">
-    <title>Increíblemente</title>
-  </programme>
-  <programme start="20261214114500 +0000" stop="20261214120000 +0000" channel="Senal Colombia">
-    <title>Increíblemente</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214120500 +0000" channel="Senal Colombia">
-    <title>Avance informativo</title>
-  </programme>
-  <programme start="20261214120500 +0000" stop="20261214123000 +0000" channel="Senal Colombia">
-    <title>Increíblemente</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Senal Colombia">
-    <title>Frailejón Ernesto Pérez y la leyenda de la gota más pura</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214130500 +0000" channel="Senal Colombia">
-    <title>Avance informativo</title>
-  </programme>
-  <programme start="20261214130500 +0000" stop="20261214133000 +0000" channel="Senal Colombia">
-    <title>El show de Perico</title>
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214134500 +0000" channel="Senal Colombia">
-    <title>Tin &amp; tan</title>
-  </programme>
-  <programme start="20261214134500 +0000" stop="20261214140000 +0000" channel="Senal Colombia">
-    <title>Don Quijote de la Láctea</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214140500 +0000" channel="Senal Colombia">
-    <title>Avance informativo</title>
-  </programme>
-  <programme start="20261214140500 +0000" stop="20261214142000 +0000" channel="Senal Colombia">
-    <title>Omm Moo: Yoga para niños</title>
-  </programme>
-  <programme start="20261214142000 +0000" stop="20261214143000 +0000" channel="Senal Colombia">
-    <title>La orquestita : Las Barbas Salvajes</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Senal Colombia">
-    <title>Guillermina y Candelario</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214150500 +0000" channel="Senal Colombia">
-    <title>Avance informativo</title>
-  </programme>
-  <programme start="20261214150500 +0000" stop="20261214160000 +0000" channel="Senal Colombia">
-    <title>Territorio mágico</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Ecuador TV">
-    <title>Telediario</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="Ecuador TV">
-    <title>Esta es mi canción</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Ecuador TV">
-    <title>Noticiero Quichua Willaykuna</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="Ecuador TV">
-    <title>Telediario</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="Ecuador TV">
-    <title>Café TV</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Ecuador TV">
-    <title>Rodando Ecuador</title>
-  </programme>
-  <programme start="20261214040000 +0000" stop="20261214100000 +0000" channel="Ecuavisa">
-    <title>Telenovelas</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214105000 +0000" channel="Ecuavisa">
-    <title>Telenovela</title>
-  </programme>
-  <programme start="20261214105000 +0000" stop="20261214115500 +0000" channel="Ecuavisa">
-    <title>Televistazo</title>
-  </programme>
-  <programme start="20261214115500 +0000" stop="20261214123000 +0000" channel="Ecuavisa">
-    <title>Contacto directo en Televistazo</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214143000 +0000" channel="Ecuavisa">
-    <title>Televistazo</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214180000 +0000" channel="Ecuavisa">
-    <title>En contacto</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="Ecuavisa Internacional">
-    <title>Políticamente correcto</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Ecuavisa Internacional">
-    <title>Esta semana</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214123000 +0000" channel="Ecuavisa Internacional">
-    <title>En Contacto</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214140000 +0000" channel="Ecuavisa Internacional">
-    <title>Los hackers de la farándula</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214153000 +0000" channel="Ecuavisa Internacional">
-    <title>Resumen de ``Los García``</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="RTS EC">
-    <title>Cine de madrugada</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="RTS EC">
-    <title>El despertar de La Noticia</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="RTS EC">
-    <title>La noticia</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214143000 +0000" channel="RTS EC">
-    <title>La noticia en la comunidad</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214160000 +0000" channel="RTS EC">
-    <title>Noticias de la mañana</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214120000 +0000" channel="C9N PY">
-    <title>Reporte matinal</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="C9N PY">
-    <title>C9 a las 9</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="C9N PY">
-    <title>C9N País</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="C9N PY">
-    <title>Platea informativa</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Latele PY">
-    <title>Heidi</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214110000 +0000" channel="Latele PY">
-    <title>La rosa de Guadalupe</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Latele PY">
-    <title>Como dice el dicho</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Latele PY">
-    <title>El manantial</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214141500 +0000" channel="Latele PY">
-    <title>Karu Pora</title>
-  </programme>
-  <programme start="20261214141500 +0000" stop="20261214151500 +0000" channel="Latele PY">
-    <title>Cabo</title>
-  </programme>
-  <programme start="20261214151500 +0000" stop="20261214163000 +0000" channel="Latele PY">
-    <title>Kuma, la otra esposa</title>
-  </programme>
-  <programme start="20261214083000 +0000" stop="20261214123000 +0000" channel="SNT PY">
-    <title>La mañana de cada día</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214142500 +0000" channel="SNT PY">
-    <title>Arriba Paraguay</title>
-  </programme>
-  <programme start="20261214142500 +0000" stop="20261214163000 +0000" channel="SNT PY">
-    <title>Informativo del mediodía</title>
-  </programme>
-  <programme start="20261214041500 +0000" stop="20261214093000 +0000" channel="Trece PY">
+  <programme start="20261215050000 +0000" stop="20261215110000 +0000" channel="Canal Capital CO">
     <title>Fin de transmisión</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Trece PY">
-    <title>Tiempo del tiempo</title>
+  <programme start="20261215110000 +0000" stop="20261215130000 +0000" channel="Canal Capital CO">
+    <title>Portal Eureka</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214120000 +0000" channel="Trece PY">
-    <title>Arriba argentinos</title>
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Canal Capital CO">
+    <title>Rodando caminos</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214133000 +0000" channel="Trece PY">
-    <title>La mañana con Moria</title>
+  <programme start="20261215133000 +0000" stop="20261215143000 +0000" channel="Canal Capital CO">
+    <title>La crítica del millón</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214153000 +0000" channel="Trece PY">
-    <title>Puro show</title>
+  <programme start="20261215143000 +0000" stop="20261215153000 +0000" channel="Canal Capital CO">
+    <title>Escocia</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="Paraguay TV">
-    <title>Duplex nacional</title>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Canal Capital CO">
+    <title>Ahora 10:30 A.M.</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214140000 +0000" channel="Paraguay TV">
-    <title>La mañana nacional</title>
+  <programme start="20261215091500 +0000" stop="20261215094500 +0000" channel="Caracol TV">
+    <title>También caerás</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Paraguay TV">
-    <title>Marandu</title>
+  <programme start="20261215094500 +0000" stop="20261215100000 +0000" channel="Caracol TV">
+    <title>Televentas</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Paraguay TV">
-    <title>Ovación deportiva</title>
+  <programme start="20261215100000 +0000" stop="20261215101500 +0000" channel="Caracol TV">
+    <title>La finca de hoy</title>
   </programme>
-  <programme start="20261214082000 +0000" stop="20261214120000 +0000" channel="Telefuturo PY">
-    <title>Día a día</title>
+  <programme start="20261215101500 +0000" stop="20261215103000 +0000" channel="Caracol TV">
+    <title>Día a día I</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214143000 +0000" channel="Telefuturo PY">
-    <title>Vive la vida</title>
+  <programme start="20261215103000 +0000" stop="20261215140000 +0000" channel="Caracol TV">
+    <title>Noticias Caracol</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214163000 +0000" channel="Telefuturo PY">
-    <title>El deportivo</title>
+  <programme start="20261215140000 +0000" stop="20261215163000 +0000" channel="Caracol TV">
+    <title>Día a día I</title>
   </programme>
-  <programme start="20261214083000 +0000" stop="20261214100000 +0000" channel="America TV PE">
-    <title>Cuarto poder</title>
+  <programme start="20261215093000 +0000" stop="20261215103000 +0000" channel="Citytv CO">
+    <title>Citynoticias de las 8</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214101600 +0000" channel="America TV PE">
-    <title>América Noticias: Primera edición</title>
+  <programme start="20261215103000 +0000" stop="20261215143000 +0000" channel="Citytv CO">
+    <title>Arriba Bogotá</title>
   </programme>
-  <programme start="20261214101600 +0000" stop="20261214120000 +0000" channel="America TV PE">
-    <title>América Noticias: Primera edición</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214135000 +0000" channel="America TV PE">
-    <title>América Noticias: Primera edición</title>
-  </programme>
-  <programme start="20261214135000 +0000" stop="20261214141000 +0000" channel="America TV PE">
-    <title>América Deportes</title>
-  </programme>
-  <programme start="20261214141000 +0000" stop="20261214143000 +0000" channel="America TV PE">
-    <title>América espectáculos</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214160000 +0000" channel="America TV PE">
-    <title>América hoy</title>
-  </programme>
-  <programme start="20261214080000 +0000" stop="20261214093000 +0000" channel="Latina PE">
-    <title>Reporte semanal</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Latina PE">
-    <title>Telebrands</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Latina PE">
-    <title>Latina noticias despierta con matinal</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Latina PE">
-    <title>Latina noticias matinal</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="Latina PE">
-    <title>Latina noticias matinal</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214170000 +0000" channel="Latina PE">
-    <title>Arriba mi gente</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="TV Peru">
-    <title>Miski Takiy</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="TV Peru">
-    <title>Jiwasanaka</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="TV Peru">
-    <title>Ñuqanchik</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214133000 +0000" channel="TV Peru">
-    <title>Primera hora</title>
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="TV Peru">
-    <title>Deporte express</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="TV Peru">
-    <title>Chicos IPE</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="TV Peru">
-    <title>Más conectados</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="Union Continental Latinoamerica">
-    <title>TDC Agro</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Union Continental Latinoamerica">
-    <title>Concepto hogar</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Union Continental Latinoamerica">
-    <title>Connie sin prisa</title>
-  </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Union Continental Latinoamerica">
-    <title>Fuera de Molde</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Union Continental Latinoamerica">
-    <title>El invitado RFI</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Union Continental Latinoamerica">
-    <title>Autores en vivo</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214143000 +0000" channel="Union Continental Latinoamerica">
-    <title>Autores en vivo</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214160000 +0000" channel="Union Continental Latinoamerica">
-    <title>Emprendi2</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="Ve Plus VE">
+  <programme start="20261215143000 +0000" stop="20261215153000 +0000" channel="Citytv CO">
     <title>¿Quién tiene la razón?</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Ve Plus VE">
-    <title>¿Quién tiene la razón?</title>
+  <programme start="20261215153000 +0000" stop="20261215163000 +0000" channel="Citytv CO">
+    <title>Primer impacto</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Ve Plus VE">
-    <title>Entre mujeres</title>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="NTN24 CO">
+    <title>El informativo</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Ve Plus VE">
-    <title>¿Quién tiene la razón?</title>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="NTN24 CO">
+    <title>El punto clave de la noticia</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="Ve Plus VE">
-    <title>El palenque</title>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="NTN24 CO">
+    <title>El informativo</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Ve Plus VE">
-    <title>Arroz con leche</title>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="NTN24 CO">
+    <title>El informativo</title>
   </programme>
-  <programme start="20261214090500 +0000" stop="20261214093000 +0000" channel="Telesur VE">
-    <title>Impacto económico matutino</title>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="NTN24 CO">
+    <title>El punto clave de la noticia</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Telesur VE">
-    <title>Conexión digital - Vespertino</title>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="NTN24 CO">
+    <title>El informativo</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214100500 +0000" channel="Telesur VE">
-    <title>Titulares</title>
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="NTN24 CO">
+    <title>La mañana</title>
   </programme>
-  <programme start="20261214100500 +0000" stop="20261214103000 +0000" channel="Telesur VE">
-    <title>Sala A</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Telesur VE">
-    <title>Lenguaje de señas</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214110500 +0000" channel="Telesur VE">
-    <title>Titulares</title>
-  </programme>
-  <programme start="20261214110500 +0000" stop="20261214113000 +0000" channel="Telesur VE">
-    <title>El mapa</title>
-  </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Telesur VE">
-    <title>Telesur Noticias</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214120500 +0000" channel="Telesur VE">
-    <title>Titulares</title>
-  </programme>
-  <programme start="20261214120500 +0000" stop="20261214123000 +0000" channel="Telesur VE">
-    <title>Somos</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Telesur VE">
-    <title>Temas del día</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214130500 +0000" channel="Telesur VE">
-    <title>Titulares</title>
-  </programme>
-  <programme start="20261214130500 +0000" stop="20261214133000 +0000" channel="Telesur VE">
-    <title>Deportes Telesur</title>
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Telesur VE">
-    <title>Telesur Noticias</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214140500 +0000" channel="Telesur VE">
-    <title>Titulares</title>
-  </programme>
-  <programme start="20261214140500 +0000" stop="20261214143000 +0000" channel="Telesur VE">
-    <title>Tras el telón</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Telesur VE">
-    <title>Reporte 360 estelar</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Telesur VE">
-    <title>Impacto económico</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="Venevision">
-    <title>Sueño con tu amor</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Venevision">
-    <title>Regalo de amor</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Venevision">
-    <title>¡Siéntese quien pueda!</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Venevision">
+  <programme start="20261215091000 +0000" stop="20261215100000 +0000" channel="RCN CO">
     <title>La rosa de Guadalupe</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Venevision">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="RCN CO">
+    <title>Noticiero de alerta</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="RCN CO">
+    <title>Noticias RCN</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215143000 +0000" channel="RCN CO">
+    <title>Mañana express</title>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215173000 +0000" channel="RCN CO">
+    <title>Buen día, Colombia</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Senal Colombia">
+    <title>Formadores</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Senal Colombia">
+    <title>Ciudadanos inteligentes</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215110500 +0000" channel="Senal Colombia">
+    <title>Avance informativo</title>
+  </programme>
+  <programme start="20261215110500 +0000" stop="20261215111500 +0000" channel="Senal Colombia">
+    <title>Lolalá, vamos a cantar</title>
+  </programme>
+  <programme start="20261215111500 +0000" stop="20261215113000 +0000" channel="Senal Colombia">
+    <title>Tin &amp; tan</title>
+  </programme>
+  <programme start="20261215113000 +0000" stop="20261215114500 +0000" channel="Senal Colombia">
+    <title>Guillermina y Candelario</title>
+  </programme>
+  <programme start="20261215114500 +0000" stop="20261215120000 +0000" channel="Senal Colombia">
+    <title>Dos pajaritos</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215120500 +0000" channel="Senal Colombia">
+    <title>Avance informativo</title>
+  </programme>
+  <programme start="20261215120500 +0000" stop="20261215121500 +0000" channel="Senal Colombia">
+    <title>Espantijos</title>
+  </programme>
+  <programme start="20261215121500 +0000" stop="20261215123000 +0000" channel="Senal Colombia">
+    <title>Omm Moo: Yoga para niños</title>
+  </programme>
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Senal Colombia">
+    <title>Dino exploradores</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215130500 +0000" channel="Senal Colombia">
+    <title>Avance informativo</title>
+  </programme>
+  <programme start="20261215130500 +0000" stop="20261215140000 +0000" channel="Senal Colombia">
+    <title>Territorio mágico</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215140500 +0000" channel="Senal Colombia">
+    <title>Avance informativo</title>
+  </programme>
+  <programme start="20261215140500 +0000" stop="20261215143000 +0000" channel="Senal Colombia">
+    <title>Josefina en la cocina</title>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Senal Colombia">
+    <title>Doctor Faga</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215150500 +0000" channel="Senal Colombia">
+    <title>Avance informativo</title>
+  </programme>
+  <programme start="20261215150500 +0000" stop="20261215153000 +0000" channel="Senal Colombia">
+    <title>Ciudadanos inteligentes</title>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Senal Colombia">
+    <title>Ciudadanos inteligentes</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215120000 +0000" channel="C9N PY">
+    <title>Reporte matinal</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="C9N PY">
+    <title>C9 a las 9</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="C9N PY">
+    <title>C9N País</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="C9N PY">
+    <title>Platea informativa</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215110000 +0000" channel="Latele PY">
+    <title>La rosa de Guadalupe</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Latele PY">
+    <title>Como dice el dicho</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Latele PY">
+    <title>El manantial</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215141500 +0000" channel="Latele PY">
+    <title>Karu Pora</title>
+  </programme>
+  <programme start="20261215141500 +0000" stop="20261215151500 +0000" channel="Latele PY">
+    <title>Cabo</title>
+  </programme>
+  <programme start="20261215151500 +0000" stop="20261215163000 +0000" channel="Latele PY">
+    <title>Kuma, la otra esposa</title>
+  </programme>
+  <programme start="20261215083000 +0000" stop="20261215123000 +0000" channel="SNT PY">
+    <title>La mañana de cada día</title>
+  </programme>
+  <programme start="20261215123000 +0000" stop="20261215142500 +0000" channel="SNT PY">
+    <title>Arriba Paraguay</title>
+  </programme>
+  <programme start="20261215142500 +0000" stop="20261215163000 +0000" channel="SNT PY">
+    <title>Informativo del mediodía</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Trece PY">
+    <title>Tiempo del tiempo</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215120000 +0000" channel="Trece PY">
+    <title>Arriba argentinos</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215133000 +0000" channel="Trece PY">
+    <title>La mañana con Moria</title>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215153000 +0000" channel="Trece PY">
+    <title>Puro show</title>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Trece PY">
+    <title>El Zorro</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="Paraguay TV">
+    <title>Duplex nacional</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215140000 +0000" channel="Paraguay TV">
+    <title>La mañana nacional</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Paraguay TV">
+    <title>Marandu</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Paraguay TV">
+    <title>Ovación deportiva</title>
+  </programme>
+  <programme start="20261215082000 +0000" stop="20261215120000 +0000" channel="Telefuturo PY">
+    <title>Día a día</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215143000 +0000" channel="Telefuturo PY">
+    <title>Vive la vida</title>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215163000 +0000" channel="Telefuturo PY">
+    <title>Meridiano informativo</title>
+  </programme>
+  <programme start="20261215083000 +0000" stop="20261215100000 +0000" channel="America TV PE">
+    <title>Mande quien mande</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215101600 +0000" channel="America TV PE">
+    <title>América Noticias: Primera edición</title>
+  </programme>
+  <programme start="20261215101600 +0000" stop="20261215120000 +0000" channel="America TV PE">
+    <title>América Noticias: Primera edición</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215135000 +0000" channel="America TV PE">
+    <title>América Noticias: Primera edición</title>
+  </programme>
+  <programme start="20261215135000 +0000" stop="20261215141000 +0000" channel="America TV PE">
+    <title>América Deportes</title>
+  </programme>
+  <programme start="20261215141000 +0000" stop="20261215143000 +0000" channel="America TV PE">
+    <title>América espectáculos</title>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215160000 +0000" channel="America TV PE">
+    <title>América hoy</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Latina PE">
+    <title>Telebrands</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Latina PE">
+    <title>Latina noticias despierta con matinal</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Latina PE">
+    <title>Latina noticias matinal</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="Latina PE">
+    <title>Latina noticias matinal</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215170000 +0000" channel="Latina PE">
+    <title>Arriba mi gente</title>
+  </programme>
+  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="TV Peru">
+    <title>Todo fútbol</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="TV Peru">
+    <title>Jiwasanaka</title>
+  </programme>
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="TV Peru">
+    <title>Ñuqanchik</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215133000 +0000" channel="TV Peru">
+    <title>Primera hora</title>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="TV Peru">
+    <title>Deporte express</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="TV Peru">
+    <title>Chicos IPE</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="TV Peru">
+    <title>Más conectados</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Union Continental Latinoamerica">
+    <title>TDC Agro</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Union Continental Latinoamerica">
+    <title>Concepto hogar</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Union Continental Latinoamerica">
+    <title>Connie sin prisa</title>
+  </programme>
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Union Continental Latinoamerica">
+    <title>Fuera de Molde</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="Union Continental Latinoamerica">
+    <title>El invitado RFI</title>
+  </programme>
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Union Continental Latinoamerica">
+    <title>Autores en vivo</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215143000 +0000" channel="Union Continental Latinoamerica">
+    <title>Autores en vivo</title>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215160000 +0000" channel="Union Continental Latinoamerica">
+    <title>Emprendi2</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Ve Plus VE">
+    <title>¿Quién tiene la razón?</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Ve Plus VE">
+    <title>Casos de Familia</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Ve Plus VE">
+    <title>Amorcito corazón</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Ve Plus VE">
+    <title>¿Quién tiene la razón?</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Ve Plus VE">
+    <title>El palenque</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Ve Plus VE">
+    <title>Los astros</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Ve Plus VE">
+    <title>Arroz con leche</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Telesur VE">
+    <title>Conexión digital - Vespertino</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215100500 +0000" channel="Telesur VE">
+    <title>Titulares</title>
+  </programme>
+  <programme start="20261215100500 +0000" stop="20261215103000 +0000" channel="Telesur VE">
+    <title>Guía tu cuerpo</title>
+  </programme>
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Telesur VE">
+    <title>Lenguaje de señas</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215110500 +0000" channel="Telesur VE">
+    <title>Titulares</title>
+  </programme>
+  <programme start="20261215110500 +0000" stop="20261215113000 +0000" channel="Telesur VE">
+    <title>El mapa</title>
+  </programme>
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Telesur VE">
+    <title>Telesur Noticias</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215120500 +0000" channel="Telesur VE">
+    <title>Titulares</title>
+  </programme>
+  <programme start="20261215120500 +0000" stop="20261215123000 +0000" channel="Telesur VE">
+    <title>Somos</title>
+  </programme>
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Telesur VE">
+    <title>Temas del día</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215130500 +0000" channel="Telesur VE">
+    <title>Titulares</title>
+  </programme>
+  <programme start="20261215130500 +0000" stop="20261215133000 +0000" channel="Telesur VE">
+    <title>Deportes Telesur</title>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Telesur VE">
+    <title>Telesur Noticias</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215140500 +0000" channel="Telesur VE">
+    <title>Titulares</title>
+  </programme>
+  <programme start="20261215140500 +0000" stop="20261215143000 +0000" channel="Telesur VE">
+    <title>El punto en la I</title>
+  </programme>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Telesur VE">
+    <title>Reporte 360 estelar</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Telesur VE">
+    <title>Impacto económico</title>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215170000 +0000" channel="Telesur VE">
+    <title>Edición central</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Venevision">
+    <title>Sueño con tu amor</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Venevision">
+    <title>Regalo de amor</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Venevision">
+    <title>¡Siéntese quien pueda!</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Venevision">
+    <title>La rosa de Guadalupe</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Venevision">
     <title>Desiguales</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Venevision">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Venevision">
     <title>El gordo y la flaca</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Venevision">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Venevision">
     <title>Noticiero Venevisión - Emisión estelar</title>
   </programme>
-  <programme start="20261214063000 +0000" stop="20261214100000 +0000" channel="VTV VE">
+  <programme start="20261215063000 +0000" stop="20261215100000 +0000" channel="VTV VE">
     <title>Entrevista</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="VTV VE">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="VTV VE">
     <title>Noticiero digital</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214120000 +0000" channel="VTV VE">
+  <programme start="20261215103000 +0000" stop="20261215120000 +0000" channel="VTV VE">
     <title>Noticiero</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="VTV VE">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="VTV VE">
     <title>Deporte - Noticiero</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="VTV VE">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="VTV VE">
     <title>La noticia vespertina</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214150000 +0000" channel="VTV VE">
+  <programme start="20261215133000 +0000" stop="20261215150000 +0000" channel="VTV VE">
     <title>Entrevista</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="VTV VE">
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="VTV VE">
     <title>La noticia estelar</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="CCTV13">
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="CCTV13">
     <title>新闻直播间</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="CCTV13">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="CCTV13">
     <title>共同关注</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214114030 +0000" channel="CCTV13">
+  <programme start="20261215110000 +0000" stop="20261215114025 +0000" channel="CCTV13">
     <title>新闻联播</title>
   </programme>
-  <programme start="20261214114030 +0000" stop="20261214120000 +0000" channel="CCTV13">
+  <programme start="20261215114025 +0000" stop="20261215120000 +0000" channel="CCTV13">
     <title>焦点访谈</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="CCTV13">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="CCTV13">
     <title>东方时空</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="CCTV13">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="CCTV13">
     <title>新闻联播</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="CCTV13">
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="CCTV13">
     <title>新闻1+1</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="CCTV13">
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="CCTV13">
     <title>国际时讯</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="CCTV13">
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="CCTV13">
     <title>环球视线</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="CCTV13">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="CCTV13">
     <title>24小时</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="NHK World Japan">
-    <title>NHK Newsline</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="NHK World Japan">
-    <title>Journeys in Japan</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="NHK World Japan">
-    <title>NHK News 7</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214105500 +0000" channel="NHK World Japan">
-    <title>The Factory Wonders</title>
-  </programme>
-  <programme start="20261214105500 +0000" stop="20261214110000 +0000" channel="NHK World Japan">
-    <title>Time-lapse Japan</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214112800 +0000" channel="NHK World Japan">
-    <title>Newsroom Tokyo</title>
-  </programme>
-  <programme start="20261214112800 +0000" stop="20261214114300 +0000" channel="NHK World Japan">
-    <title>Direct Talk</title>
-  </programme>
-  <programme start="20261214114300 +0000" stop="20261214115500 +0000" channel="NHK World Japan">
-    <title>Culture Crossroads</title>
-  </programme>
-  <programme start="20261214115500 +0000" stop="20261214120000 +0000" channel="NHK World Japan">
-    <title>Hello! NHK World Japan</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="NHK World Japan">
-    <title>Newsroom Tokyo</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="NHK World Japan">
-    <title>Dive in Tokyo</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="NHK World Japan">
-    <title>NHK Newsline</title>
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="NHK World Japan">
-    <title>Seasoning the Seasons</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="NHK World Japan">
-    <title>NHK Newsline</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="NHK World Japan">
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="NHK World Japan">
     <title>Medical Frontiers</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="NHK World Japan">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="NHK World Japan">
+    <title>NHK News 7</title>
+  </programme>
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="NHK World Japan">
+    <title>Biz Stream</title>
+  </programme>
+  <programme start="20261215110000 +0000" stop="20261215112800 +0000" channel="NHK World Japan">
+    <title>Newsroom Tokyo</title>
+  </programme>
+  <programme start="20261215112800 +0000" stop="20261215114300 +0000" channel="NHK World Japan">
+    <title>Direct Talk</title>
+  </programme>
+  <programme start="20261215114300 +0000" stop="20261215115500 +0000" channel="NHK World Japan">
+    <title>Magical Japanese</title>
+  </programme>
+  <programme start="20261215115500 +0000" stop="20261215120000 +0000" channel="NHK World Japan">
+    <title>Easy Japanese</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="NHK World Japan">
+    <title>Newsroom Tokyo</title>
+  </programme>
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="NHK World Japan">
+    <title>Dining with the Chef</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="NHK World Japan">
     <title>NHK Newsline</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="NDTV 24x7">
-    <title>News</title>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="NHK World Japan">
+    <title>Document 72 Hours</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="NDTV 24x7">
-    <title>News</title>
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="NHK World Japan">
+    <title>NHK Newsline</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="NDTV 24x7">
-    <title>News</title>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="NHK World Japan">
+    <title>Science View</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="NDTV 24x7">
-    <title>NDTV Newsroom</title>
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="NHK World Japan">
+    <title>NHK Newsline</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="NDTV 24x7">
-    <title>NDTV Newsroom</title>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="NHK World Japan">
+    <title>Journeys in Japan</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="NDTV 24x7">
-    <title>PRIME 5</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="NDTV 24x7">
-    <title>PRIME 5</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="NDTV 24x7">
-    <title>Nationwide@6</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="NDTV 24x7">
-    <title>Nationwide@6</title>
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="NDTV 24x7">
-    <title>Southern View</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="NDTV 24x7">
-    <title>Southern View</title>
-  </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="NDTV 24x7">
-    <title>The Buck Stops Here</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="NDTV 24x7">
-    <title>The Buck Stops Here</title>
-  </programme>
-  <programme start="20261214090500 +0000" stop="20261214093000 +0000" channel="Metro TV ID">
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Metro TV ID">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Metro TV ID">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Metro TV ID">
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Metro TV ID">
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Metro TV ID">
+  <programme start="20261215120000 +0000" stop="20261215120500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214120500 +0000" channel="Metro TV ID">
+  <programme start="20261215120500 +0000" stop="20261215123000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214120500 +0000" stop="20261214123000 +0000" channel="Metro TV ID">
+  <programme start="20261215123000 +0000" stop="20261215124500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214124500 +0000" channel="Metro TV ID">
+  <programme start="20261215124500 +0000" stop="20261215130000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214124500 +0000" stop="20261214130000 +0000" channel="Metro TV ID">
+  <programme start="20261215130000 +0000" stop="20261215130500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214130500 +0000" channel="Metro TV ID">
+  <programme start="20261215130500 +0000" stop="20261215133000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214130500 +0000" stop="20261214133000 +0000" channel="Metro TV ID">
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Metro TV ID">
+  <programme start="20261215140000 +0000" stop="20261215140500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214140500 +0000" channel="Metro TV ID">
+  <programme start="20261215140500 +0000" stop="20261215150000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214140500 +0000" stop="20261214143000 +0000" channel="Metro TV ID">
+  <programme start="20261215150000 +0000" stop="20261215150500 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Metro TV ID">
+  <programme start="20261215150500 +0000" stop="20261215153000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214150500 +0000" channel="Metro TV ID">
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Metro TV ID">
     <title>Metro TV</title>
   </programme>
-  <programme start="20261214150500 +0000" stop="20261214153000 +0000" channel="Metro TV ID">
-    <title>Metro TV</title>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Arirang TV">
+    <title>Gugak The Music Of Korea</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214101000 +0000" channel="Arirang TV">
-    <title>Show K-Pop</title>
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Arirang TV">
+    <title>With Science, We Live</title>
   </programme>
-  <programme start="20261214101000 +0000" stop="20261214103000 +0000" channel="Arirang TV">
-    <title>K-Culture Minutes</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Arirang TV">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Arirang TV">
     <title>Countryside Escape</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Arirang TV">
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Arirang TV">
     <title>NewsCenter</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Arirang TV">
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Arirang TV">
     <title>Within The Frame</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Arirang TV">
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="Arirang TV">
     <title>K-Culture Dive</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214125000 +0000" channel="Arirang TV">
+  <programme start="20261215123000 +0000" stop="20261215125000 +0000" channel="Arirang TV">
     <title>K-Culture Minutes</title>
   </programme>
-  <programme start="20261214125000 +0000" stop="20261214130000 +0000" channel="Arirang TV">
+  <programme start="20261215125000 +0000" stop="20261215130000 +0000" channel="Arirang TV">
     <title>Hello, K-Heritage</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214132000 +0000" channel="Arirang TV">
+  <programme start="20261215130000 +0000" stop="20261215132000 +0000" channel="Arirang TV">
     <title>Arirang Special</title>
   </programme>
-  <programme start="20261214132000 +0000" stop="20261214133000 +0000" channel="Arirang TV">
-    <title>K-Campus, Where Dreams Begin</title>
+  <programme start="20261215132000 +0000" stop="20261215133000 +0000" channel="Arirang TV">
+    <title>Arirang Special</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Arirang TV">
-    <title>SmartBiz Accelerators</title>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Arirang TV">
+    <title>Diplomat's Archive: Hidden Stories</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Arirang TV">
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Arirang TV">
     <title>Press Perspective</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214145000 +0000" channel="Arirang TV">
+  <programme start="20261215143000 +0000" stop="20261215145000 +0000" channel="Arirang TV">
     <title>The Grand Heritage K-ASMR</title>
   </programme>
-  <programme start="20261214145000 +0000" stop="20261214150000 +0000" channel="Arirang TV">
+  <programme start="20261215145000 +0000" stop="20261215150000 +0000" channel="Arirang TV">
     <title>The Grand Heritage K-ASMR</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Arirang TV">
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Arirang TV">
     <title>News Generation</title>
   </programme>
-  <programme start="20261214085500 +0000" stop="20261214102000 +0000" channel="KBS World">
-    <title>ABU TV Song Festival 2026</title>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Arirang TV">
+    <title>Moo No Plan</title>
   </programme>
-  <programme start="20261214102000 +0000" stop="20261214113500 +0000" channel="KBS World">
+  <programme start="20261215085500 +0000" stop="20261215102000 +0000" channel="KBS World">
+    <title>The Seasons</title>
+  </programme>
+  <programme start="20261215102000 +0000" stop="20261215113500 +0000" channel="KBS World">
     <title>The Man in the Mask</title>
   </programme>
-  <programme start="20261214113500 +0000" stop="20261214121000 +0000" channel="KBS World">
+  <programme start="20261215113500 +0000" stop="20261215121000 +0000" channel="KBS World">
     <title>Mission: Mompossible</title>
   </programme>
-  <programme start="20261214121000 +0000" stop="20261214125000 +0000" channel="KBS World">
+  <programme start="20261215121000 +0000" stop="20261215125000 +0000" channel="KBS World">
     <title>A Trap Called Desire</title>
   </programme>
-  <programme start="20261214125000 +0000" stop="20261214140500 +0000" channel="KBS World">
+  <programme start="20261215125000 +0000" stop="20261215140500 +0000" channel="KBS World">
     <title>Villains Everywhere</title>
   </programme>
-  <programme start="20261214140500 +0000" stop="20261214153500 +0000" channel="KBS World">
-    <title>Stars' Top Recipe at Fun-Staurant</title>
+  <programme start="20261215140500 +0000" stop="20261215152000 +0000" channel="KBS World">
+    <title>The Detox Project</title>
   </programme>
-  <programme start="20261214083000 +0000" stop="20261214093000 +0000" channel="ABS CBN News Channel">
-    <title>TOP STORY</title>
+  <programme start="20261215152000 +0000" stop="20261215153500 +0000" channel="KBS World">
+    <title>My Run, My Way</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="ABS CBN News Channel">
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="ABS CBN News Channel">
     <title>POTLUCK</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="ABS CBN News Channel">
-    <title>EXECUTIVE CLASS</title>
-  </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="ABS CBN News Channel">
-    <title>AMERICA'S HIDDEN HISTORY</title>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="ABS CBN News Channel">
-    <title>24X24</title>
-  </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="ABS CBN News Channel">
-    <title>24X24</title>
-  </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="ABS CBN News Channel">
-    <title>THE BOARDROOM</title>
-  </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="ABS CBN News Channel">
-    <title>ANC PRESENTS</title>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="ABS CBN News Channel">
-    <title>THE WORLD TONIGHT</title>
-  </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="ABS CBN News Channel">
-    <title>EXECUTIVE CLASS</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="ABS CBN News Channel">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="ABS CBN News Channel">
     <title>BEYOND THE EXCHANGE</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="ABS CBN News Channel">
-    <title>BANKER AFTER DARK</title>
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="ABS CBN News Channel">
+    <title>EIC ON THE MOVE</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="ABS CBN News Channel">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="ABS CBN News Channel">
     <title>BEACHED</title>
   </programme>
-  <programme start="20261214083000 +0000" stop="20261214093000 +0000" channel="Channel 8 Mediacorp">
-    <title>Golden City (Ep 801 - 1,071) - EP 807 / 多情城市</title>
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="ABS CBN News Channel">
+    <title>STARTUP</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214103000 +0000" channel="Channel 8 Mediacorp">
-    <title>Golden City (Ep 801 - 1,071) - EP 808 / 多情城市</title>
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="ABS CBN News Channel">
+    <title>ANC PRESENTS</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214113000 +0000" channel="Channel 8 Mediacorp">
-    <title>(Live) Hello Singapore - EP 184 / 狮城有约</title>
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="ABS CBN News Channel">
+    <title>THE WORLD TONIGHT</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Channel 8 Mediacorp">
-    <title>Unchained Medley - EP 29 / 灵戏逼人</title>
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="ABS CBN News Channel">
+    <title>BEYOND THE EXCHANGE</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Channel 8 Mediacorp">
-    <title>Axian’s Street Journeys - EP 10 / 阿贤逛老街</title>
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="ABS CBN News Channel">
+    <title>ANC PRESENTS</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Channel 8 Mediacorp">
-    <title>Road Trip Down Under - EP 10 / 他们的澳洲驾期</title>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="ABS CBN News Channel">
+    <title>MY ITALY WITH MARGARITA</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Channel 8 Mediacorp">
-    <title>Indebted - EP 13 / 非比寻偿</title>
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="ABS CBN News Channel">
+    <title>24X24</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Channel 8 Mediacorp">
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="ABS CBN News Channel">
+    <title>24X24</title>
+  </programme>
+  <programme start="20261215093000 +0000" stop="20261215103000 +0000" channel="Channel 8 Mediacorp">
+    <title>Golden City (Ep 801 - 1,071) - EP 810 / 多情城市</title>
+  </programme>
+  <programme start="20261215103000 +0000" stop="20261215113000 +0000" channel="Channel 8 Mediacorp">
+    <title>(Live) Hello Singapore - EP 185 / 狮城有约</title>
+  </programme>
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Channel 8 Mediacorp">
+    <title>Unchained Medley - EP 30 / 灵戏逼人</title>
+  </programme>
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="Channel 8 Mediacorp">
+    <title>Law LOL - EP 3 / 暴牙菇与流氓律师</title>
+  </programme>
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Channel 8 Mediacorp">
+    <title>Tuesday Report : Tales Under The Tentage - EP 3 / 星期二特写 棚下的精彩</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Channel 8 Mediacorp">
+    <title>Indebted - EP 14 / 非比寻偿</title>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Channel 8 Mediacorp">
     <title>(Live) News Tonight / 晚间新闻</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Channel 8 Mediacorp">
-    <title>Girls on the Go - EP 4 / 女行团</title>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Channel 8 Mediacorp">
+    <title>Health 2.0 - EP 3 / 健康2.0</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Channel 8 Mediacorp">
-    <title>Blossom - EP 15 / 九重紫</title>
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Channel 8 Mediacorp">
+    <title>Blossom - EP 16 / 九重紫</title>
   </programme>
-  <programme start="20261214090200 +0000" stop="20261214100000 +0000" channel="CNA Mediacorp">
-    <title>Insight</title>
+  <programme start="20261215090200 +0000" stop="20261215100000 +0000" channel="CNA Mediacorp">
+    <title>Singapore Hour</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="CNA Mediacorp">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="CNA Mediacorp">
     <title>East Asia Tonight</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="CNA Mediacorp">
-    <title>Shutdown</title>
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="CNA Mediacorp">
+    <title>Undercover Asia S13: Big Cats For Sale</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="CNA Mediacorp">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="CNA Mediacorp">
     <title>Asia Tonight</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="CNA Mediacorp">
-    <title>Undercover Asia S12</title>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="CNA Mediacorp">
+    <title>Inside The Great ATM Heist</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="CNA Mediacorp">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="CNA Mediacorp">
     <title>Singapore Tonight</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="CNA Mediacorp">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="CNA Mediacorp">
     <title>Undercover Asia S12</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Al Arabiya">
-    <title>Al Arabiya News</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Al Arabiya">
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Al Arabiya">
     <title>The Arab Markets</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Al Arabiya">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Al Arabiya">
     <title>Al Arabiya News</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Al Arabiya">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Al Arabiya">
     <title>Business Lunch</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Al Arabiya">
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Al Arabiya">
     <title>Al Arabiya News</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214123000 +0000" channel="Al Arabiya">
+  <programme start="20261215113000 +0000" stop="20261215123000 +0000" channel="Al Arabiya">
     <title>Closing Bell</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Al Arabiya">
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Al Arabiya">
     <title>Sports News</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Al Arabiya">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Al Arabiya">
     <title>Al Arabiya News</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Al Arabiya">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Al Arabiya">
     <title>Al Arabiya News</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214150500 +0000" channel="Al Arabiya">
+  <programme start="20261215150000 +0000" stop="20261215150500 +0000" channel="Al Arabiya">
     <title>Al Arabiya News</title>
   </programme>
-  <programme start="20261214150500 +0000" stop="20261214160000 +0000" channel="Al Arabiya">
+  <programme start="20261215150500 +0000" stop="20261215160000 +0000" channel="Al Arabiya">
     <title>Your Interactions</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Al Jazeera english">
-    <title>News Live</title>
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Al Jazeera english">
+    <title>Witness</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Al Jazeera english">
-    <title>Dying Earth</title>
-  </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Al Jazeera english">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Al Jazeera english">
     <title>Newshour</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Al Jazeera english">
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Al Jazeera english">
     <title>News Live</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Al Jazeera english">
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Al Jazeera english">
     <title>Inside Story</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Al Jazeera english">
-    <title>La case du siècle</title>
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Al Jazeera english">
+    <title>Witness</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Al Jazeera english">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Al Jazeera english">
     <title>NEWSHOUR: The World Now</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Al Jazeera english">
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Al Jazeera english">
     <title>News Live</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Al Jazeera english">
-    <title>Counting the Cost</title>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Al Jazeera english">
+    <title>The Listening Post</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Al Jazeera english">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Al Jazeera english">
     <title>NEWSHOUR: The Wider Story</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="Sky News Arabia">
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Sky News Arabia">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="Sky News Arabia">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Sky News Arabia">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="Sky News Arabia">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Sky News Arabia">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="Sky News Arabia">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Sky News Arabia">
     <title>سكاي نيوز عربية</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214100000 +0000" channel="Al Jazeera arabic">
+  <programme start="20261215080000 +0000" stop="20261215100000 +0000" channel="Al Jazeera arabic">
     <title>Noon Show</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214100500 +0000" channel="Al Jazeera arabic">
+  <programme start="20261215100000 +0000" stop="20261215100500 +0000" channel="Al Jazeera arabic">
     <title>News Summary</title>
   </programme>
-  <programme start="20261214100500 +0000" stop="20261214110000 +0000" channel="Al Jazeera arabic">
-    <title>Programme</title>
+  <programme start="20261215100500 +0000" stop="20261215110000 +0000" channel="Al Jazeera arabic">
+    <title>Balance Of Power</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214110500 +0000" channel="Al Jazeera arabic">
+  <programme start="20261215110000 +0000" stop="20261215110500 +0000" channel="Al Jazeera arabic">
     <title>News Summary</title>
   </programme>
-  <programme start="20261214110500 +0000" stop="20261214120000 +0000" channel="Al Jazeera arabic">
-    <title>The Interview</title>
+  <programme start="20261215110500 +0000" stop="20261215120000 +0000" channel="Al Jazeera arabic">
+    <title>The Rest Of The Story</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="Al Jazeera arabic">
+  <programme start="20261215120000 +0000" stop="20261215140000 +0000" channel="Al Jazeera arabic">
     <title>Midday Show</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214140500 +0000" channel="Al Jazeera arabic">
+  <programme start="20261215140000 +0000" stop="20261215140500 +0000" channel="Al Jazeera arabic">
     <title>News Bulletin</title>
   </programme>
-  <programme start="20261214140500 +0000" stop="20261214143000 +0000" channel="Al Jazeera arabic">
+  <programme start="20261215140500 +0000" stop="20261215143000 +0000" channel="Al Jazeera arabic">
     <title>Networks</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Al Jazeera arabic">
-    <title>Diaspora</title>
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Al Jazeera arabic">
+    <title>The Tech Factor</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Al Jazeera arabic">
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Al Jazeera arabic">
     <title>News Bulletin</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214092900 +0000" channel="ABC News AU">
-    <title>ABC News Tonight</title>
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Al Jazeera arabic">
+    <title>Buisness Today</title>
   </programme>
-  <programme start="20261214092900 +0000" stop="20261214100000 +0000" channel="ABC News AU">
+  <programme start="20261215092900 +0000" stop="20261215100000 +0000" channel="ABC News AU">
     <title>Australian Story</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214102900 +0000" channel="ABC News AU">
+  <programme start="20261215100000 +0000" stop="20261215102900 +0000" channel="ABC News AU">
     <title>The World</title>
   </programme>
-  <programme start="20261214102900 +0000" stop="20261214110000 +0000" channel="ABC News AU">
+  <programme start="20261215102900 +0000" stop="20261215110000 +0000" channel="ABC News AU">
     <title>Foreign Correspondent</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="ABC News AU">
+  <programme start="20261215110000 +0000" stop="20261215113400 +0000" channel="ABC News AU">
     <title>ABC Nightly News</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="ABC News AU">
-    <title>Kitchen Cabinet</title>
+  <programme start="20261215113400 +0000" stop="20261215120000 +0000" channel="ABC News AU">
+    <title>Expanse: Disappearing in the Devil's Triangle</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214122900 +0000" channel="ABC News AU">
+  <programme start="20261215120000 +0000" stop="20261215122900 +0000" channel="ABC News AU">
     <title>ABC Late News</title>
   </programme>
-  <programme start="20261214122900 +0000" stop="20261214130000 +0000" channel="ABC News AU">
+  <programme start="20261215122900 +0000" stop="20261215130000 +0000" channel="ABC News AU">
     <title>7.30</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="ABC News AU">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="ABC News AU">
     <title>ABC Late News</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="ABC News AU">
-    <title>Asia News Week</title>
-  </programme>
-  <programme start="20261214140000 +0000" stop="20261214141700 +0000" channel="ABC News AU">
-    <title>ABC Late News</title>
-  </programme>
-  <programme start="20261214141700 +0000" stop="20261214144700 +0000" channel="ABC News AU">
-    <title>The Regions</title>
-  </programme>
-  <programme start="20261214144700 +0000" stop="20261214145800 +0000" channel="ABC News AU">
-    <title>Common Cause</title>
-  </programme>
-  <programme start="20261214145800 +0000" stop="20261214150000 +0000" channel="ABC News AU">
-    <title>ABC News Update</title>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214152900 +0000" channel="ABC News AU">
-    <title>DW News</title>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="ABC TV AU">
-    <title>I Was Actually There</title>
-  </programme>
-  <programme start="20261214093000 +0000" stop="20261214110500 +0000" channel="ABC TV AU">
-    <title>Silenced</title>
-  </programme>
-  <programme start="20261214110500 +0000" stop="20261214113000 +0000" channel="ABC TV AU">
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="ABC News AU">
     <title>If You're Listening</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214131500 +0000" channel="ABC TV AU">
-    <title>Girls Can't Surf</title>
+  <programme start="20261215140000 +0000" stop="20261215141700 +0000" channel="ABC News AU">
+    <title>ABC Late News</title>
   </programme>
-  <programme start="20261214131500 +0000" stop="20261214140000 +0000" channel="ABC TV AU">
+  <programme start="20261215141700 +0000" stop="20261215144700 +0000" channel="ABC News AU">
+    <title>If You're Listening</title>
+  </programme>
+  <programme start="20261215144700 +0000" stop="20261215145800 +0000" channel="ABC News AU">
+    <title>Common Cause</title>
+  </programme>
+  <programme start="20261215145800 +0000" stop="20261215150000 +0000" channel="ABC News AU">
+    <title>ABC News Update</title>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215152900 +0000" channel="ABC News AU">
+    <title>DW News</title>
+  </programme>
+  <programme start="20261215152900 +0000" stop="20261215160000 +0000" channel="ABC News AU">
+    <title>7.30</title>
+  </programme>
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="ABC TV AU">
+    <title>The King In Australia</title>
+  </programme>
+  <programme start="20261215100000 +0000" stop="20261215105000 +0000" channel="ABC TV AU">
+    <title>Steve Backshall's Royal Arctic Challenge</title>
+  </programme>
+  <programme start="20261215105000 +0000" stop="20261215115000 +0000" channel="ABC TV AU">
+    <title>The Kingdom: The World's Most Powerful Prince</title>
+  </programme>
+  <programme start="20261215115000 +0000" stop="20261215124000 +0000" channel="ABC TV AU">
+    <title>Dirty Business</title>
+  </programme>
+  <programme start="20261215124000 +0000" stop="20261215141000 +0000" channel="ABC TV AU">
+    <title>Silenced</title>
+  </programme>
+  <programme start="20261215141000 +0000" stop="20261215144000 +0000" channel="ABC TV AU">
+    <title>If You're Listening</title>
+  </programme>
+  <programme start="20261215144000 +0000" stop="20261215152500 +0000" channel="ABC TV AU">
     <title>Murdoch Mysteries</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214144500 +0000" channel="ABC TV AU">
-    <title>Long Lost Family</title>
-  </programme>
-  <programme start="20261214144500 +0000" stop="20261214162000 +0000" channel="ABC TV AU">
+  <programme start="20261215152500 +0000" stop="20261215162000 +0000" channel="ABC TV AU">
     <title>rage Charts</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214100000 +0000" channel="News24 AU">
+  <programme start="20261215090000 +0000" stop="20261215100000 +0000" channel="News24 AU">
     <title>Sharri (?)</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="News24 AU">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="News24 AU">
     <title>Paul Murray Live (?)</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="News24 AU">
+  <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="News24 AU">
     <title>The Late Debate (?)</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="News24 AU">
+  <programme start="20261215120000 +0000" stop="20261215130000 +0000" channel="News24 AU">
     <title>The Rita Panahi Show (?)</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="News24 AU">
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="News24 AU">
     <title>Late Edition (?)</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="News24 AU">
+  <programme start="20261215140000 +0000" stop="20261215150000 +0000" channel="News24 AU">
     <title>Credlin (?)</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214160000 +0000" channel="News24 AU">
+  <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="News24 AU">
     <title>The Bolt Report (?)</title>
   </programme>
-  <programme start="20261214080000 +0000" stop="20261214110000 +0000" channel="Medi1TV Afrique">
+  <programme start="20261215080000 +0000" stop="20261215110000 +0000" channel="Medi1TV Afrique">
     <title>La chaîne d'information, de reportages et de documentaires du Grand Maghreb</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214140000 +0000" channel="Medi1TV Afrique">
+  <programme start="20261215110000 +0000" stop="20261215140000 +0000" channel="Medi1TV Afrique">
     <title>La chaîne d'information, de reportages et de documentaires du Grand Maghreb</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214170000 +0000" channel="Medi1TV Afrique">
+  <programme start="20261215140000 +0000" stop="20261215170000 +0000" channel="Medi1TV Afrique">
     <title>La chaîne d'information, de reportages et de documentaires du Grand Maghreb</title>
   </programme>
-  <programme start="20261214090000 +0000" stop="20261214093000 +0000" channel="Africanews">
+  <programme start="20261215093000 +0000" stop="20261215100000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214093000 +0000" stop="20261214100000 +0000" channel="Africanews">
+  <programme start="20261215100000 +0000" stop="20261215103000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214103000 +0000" channel="Africanews">
+  <programme start="20261215103000 +0000" stop="20261215110000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214103000 +0000" stop="20261214110000 +0000" channel="Africanews">
+  <programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="Africanews">
+  <programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="Africanews">
+  <programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Africanews">
+  <programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="Africanews">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="Africanews">
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Africanews">
+  <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214143000 +0000" channel="Africanews">
+  <programme start="20261215143000 +0000" stop="20261215150000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214143000 +0000" stop="20261214150000 +0000" channel="Africanews">
+  <programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214150000 +0000" stop="20261214153000 +0000" channel="Africanews">
+  <programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="Africanews">
     <title>Africanews</title>
   </programme>
-  <programme start="20261214083000 +0000" stop="20261214100000 +0000" channel="Al Masriyah">
+  <programme start="20261215083000 +0000" stop="20261215100000 +0000" channel="Al Masriyah">
     <title>Once Upon A Time</title>
   </programme>
-  <programme start="20261214100000 +0000" stop="20261214110000 +0000" channel="Al Masriyah">
+  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="Al Masriyah">
     <title>Kitchen Of Al Hayat</title>
   </programme>
-  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="Al Masriyah">
+  <programme start="20261215110000 +0000" stop="20261215130000 +0000" channel="Al Masriyah">
     <title>Homeland Of Recitation</title>
   </programme>
-  <programme start="20261214130000 +0000" stop="20261214133000 +0000" channel="Al Masriyah">
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="Al Masriyah">
     <title>The Good In People</title>
   </programme>
-  <programme start="20261214133000 +0000" stop="20261214140000 +0000" channel="Al Masriyah">
+  <programme start="20261215133000 +0000" stop="20261215140000 +0000" channel="Al Masriyah">
     <title>Imam Al Tayyeb</title>
   </programme>
-  <programme start="20261214140000 +0000" stop="20261214160000 +0000" channel="Al Masriyah">
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="Al Masriyah">
     <title>4 Sherif Street</title>
   </programme>
 </tv>
